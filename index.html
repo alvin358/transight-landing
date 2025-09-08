@@ -1,0 +1,1209 @@
+<!doctype html>
+<html lang="en">
+
+<!-- Head -->
+<head>
+    <!-- Page Meta Tags-->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon/favicon-16x16.png">
+    <link rel="mask-icon" href="./assets/images/favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="./assets/css/libs.bundle.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./assets/css/theme.bundle.css" />
+
+    <!-- Fix for custom scrollbar if JS is disabled-->
+    <noscript>
+        <style>
+            .dot-sep .list-inline-item + .list-inline-item::before {
+                content: "·";
+                opacity: .5;
+                margin: 0 .5rem;
+            }
+        </style>
+    </noscript>
+
+    <style>
+        .logo-fallback { display:none; text-align:center; font-weight:700; font-size:1.05rem; letter-spacing:.2px; line-height:1; padding:.25rem 0; }
+        .logo-img { display:block; max-width:100%; height:auto; margin:0 auto; }
+    </style>
+
+    <!-- Page Title -->
+    <title>TranSight | 가상자산 추적 솔루션 & 블록체인 인텔리젼스</title>
+    
+</head>
+<body class="">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white ">
+        <div class="container">
+    
+            <!-- Logo-->
+            <a class="navbar-brand d-flex align-items-center lh-1 me-10 transition-opacity opacity-75-hover" href="./index.html">
+                <img src="./assets/images/logos/TranSight.svg" alt="TranSight" class="h-40px">
+            </a>
+            <!-- / Logo-->
+    
+            <!-- Mobile Menu Btn-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="ri-menu-line"></i>
+            </button>
+            <!-- /Mobile Menu Btn-->
+    
+            <div class="collapse navbar-collapse justify-content-between align-items-center" id="navbarSupportedContent">
+                <ul class="navbar-nav">
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-haspopup="true" aria-expanded="false">
+                            Features
+                        </a>
+                        <!-- Features dropdown menu-->
+                        <div class="dropdown-menu dropdown-megamenu">
+                            <div class="container">
+                                <!-- Dropdown Menu Links Section-->
+                                <div class="row py-lg-5 gx-8">
+                                
+                                
+                                    <!-- menu row-->
+                                    <div class="col-auto me-4 mb-4 me-lg-0 mb-lg-0 col-lg-4 d-flex align-items-start">
+                                        <span class="f-w-16 d-block text-primary me-4 d-none d-lg-flex">
+                                            <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline opacity=".4" points="2 12 12 17 22 12"></polyline></svg>
+                                        </span>
+                                        <div class="position-relative">
+                                            <h6 class="dropdown-heading">TranSight Web</h6>
+                                            <p class="text-muted">수사관, 분석관, 컴플라이언스 담당자가 직접 추적·분석하고,타 얼라이언스에 계정 동결 및 협조를 요청하는 데에 필요한Tool &amp; Protocol.</p>
+                                            <a href="#Mainservice" class="fw-medium fs-7 text-decoration-none link-cover">Read more &rarr;</a>
+                                        </div>
+                                    </div>
+                                    <!-- /menu row-->
+                                
+                                    <!-- menu row-->
+                                    <div class="col-auto me-4 mb-4 me-lg-0 mb-lg-0 col-lg-4 d-flex align-items-start">
+                                        <span class="f-w-16 d-block text-primary me-4 d-none d-lg-flex">
+                                            <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect opacity=".3" x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+                                        </span>
+                                        <div class="position-relative">
+                                            <h6 class="dropdown-heading">TranSight API</h6>
+                                            <p class="text-muted">VASP와 스테이블코인 재단이 모든 블록체인 트랜잭션의 위험성을 점검하고 규제 요건에 맞게 대응할 수 있도록 지원하는 실시간 모니터링 서비스.</p>
+                                            <a href="#Mainservice" class="fw-medium fs-7 text-decoration-none link-cover">Read more &rarr;</a>
+                                        </div>
+                                    </div>
+                                    <!-- /menu row-->    
+                                
+                                    <!-- menu row-->
+                                    <div class="col-auto me-4 mb-4 me-lg-0 mb-lg-0 col-lg-4 d-flex align-items-start">
+                                        <span class="f-w-16 d-block text-primary me-4 d-none d-lg-flex">
+                                            <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path opacity=".4" d="M13 6h3a2 2 0 0 1 2 2v7"></path><line opacity=".4" x1="6" y1="9" x2="6" y2="21"></line></svg>
+                                        </span>
+                                        <div class="position-relative">
+                                            <h6 class="dropdown-heading">Professional Analysis</h6>
+                                            <p class="text-muted">블록체인 전문 분석관이 직접 케이스를 심층 분석하고 증빙과 함께 리포트를 작성해 제공하는 맞춤형 서포트.</p>
+                                            <a href="#Mainservice" class="fw-medium fs-7 text-decoration-none link-cover">Read more &rarr;</a>
+                                        </div>
+                                    </div>
+                                    <!-- /menu row-->
+                                
+                                
+                                </div>
+                                
+                                <!-- Latest from the blog-->
+                                <div class="mt-4 border-top d-none d-lg-flex flex-column py-5">
+                                    <p class="text-muted">SaferView by SaferBlock</p>
+                                    <a href="https://saferblock.io/insight/safer-view/30">라자루스의 돈세탁 과정 – Huione을 통한 현금화의 실체 &rarr;</a>
+                                    <a href="https://saferblock.io/insight/safer-view/33">토큰 승인과 Revoke : 해킹 방지를 위한 첫걸음 &rarr;</a>
+                                    <a href="https://saferblock.io/insight/safer-view/34">Web3 지갑 해킹 사례 : 해킹 과정과 원리 &rarr;</a>
+                                </div>
+                                <!-- / Latest from the blog-->                <!-- /Dropdown Menu Links Section-->
+                            </div>
+                        </div>
+                        <!-- / Features dropdown menu-->
+                    </li>    
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://saferblock.io/safer-view">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://bonanza-factory.co.kr/eng/company/about.php">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://bonanza-factory.co.kr/eng/news/inquiry.php">Contact</a>
+                    </li>
+                </ul>            
+                <div class="d-flex justify-content-end">
+                    <!-- Lang Dropdown -->
+                    <div class="dropdown me-2">
+                        <button class="btn btn-link dropdown-toggle text-muted px-2" type="button" id="langDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                        <span id="currentLang">KR</span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="langDropdown">
+                        <li><a class="dropdown-item" href="#" data-lang="kr">KR</a></li>
+                        <li><a class="dropdown-item" href="#" data-lang="en">EN</a></li>
+                        </ul>
+                    </div>
+                    <a href="#" class="btn btn-primary ms-2" role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer">Get started</a>
+                </div>
+            </div>
+        </div>
+    </nav>    <!-- / Navbar-->
+
+    <!-- Main Section-->
+    <main class="mt-0 ">
+        <!-- Page Content Goes Here -->
+
+        <!-- Hero Content-->
+        <div class="container pt-4 pt-md-6 pt-lg-8 pb-8 pb-lg-10 position-relative">
+            <div class="row gx-10 align-items-center">
+                <!-- Hero Text-->
+                <div class="col-12 col-lg-6 position-relative z-index-20 text-center text-lg-start" data-aos="fade-in">
+                    <h1 class="display-3 fw-bold mb-4">For your easiest Crypto Analysis</h1>
+                    <h2 class="fs-5 text-muted fw-light lh-base">For AML Compliance, For Investigation,<br>The Most Effective Data, Easiest Analysis.</h2>
+
+                    <a href="https://www.youtube.com/embed/tCz-mAfjISg?si=dq70cEnJUqf4t4Sc" class="text-decoration-none text-primary fw-bolder d-flex fs-7 justify-content-center justify-content-lg-start" data-bs-toggle="modal"
+                        data-bs-target="#videoIframeModal"
+                        data-pixr-video-iframe="https://www.youtube.com/embed/58k8J0-d1SE?si=GcQwg15neakD1t-a"
+                        role="button"><i class="ri-play-circle-line align-bottom me-1"></i> How it works</a>
+
+                    <div class="mt-4 pt-1 d-flex flex-column flex-md-row justify-content-center justify-content-lg-start">
+                        <a href="#demoDrawer" class="btn btn-primary mb-2 mb-md-0" role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer">Request a Demo</a>
+                        <a href="https://saferblock.io/report" class="btn btn-link text-decoration-none text-muted ms-2 bg-light-hover"
+                            role="button" data-i18n="hero.reportCrime">또는 범죄 신고하기</a>
+                    </div>
+                    <ul class="list-unstyled d-none d-md-flex align-items-center small text-muted mt-3 pt-1 fw-medium fs-9 justify-content-center justify-content-lg-start">
+                        <li class="me-4 d-flex align-items-center"><i
+                                class="ri-checkbox-circle-fill text-success ri-lg me-1"></i> For Investigation</li>
+                        <li class="me-4 d-flex align-items-center"><i
+                                class="ri-checkbox-circle-fill text-success ri-lg me-1"></i> For AML Compliance</li>
+                        <li class="me-4 d-flex align-items-center"><i
+                                class="ri-checkbox-circle-fill text-success ri-lg me-1"></i> 30 day free trial</li>
+                    </ul>
+                </div>
+                <!-- / Hero Text-->
+
+                <!-- Hero Graphic-->
+                <div class="col-12 col-lg-6 mt-5 mt-lg-0 align-self-stretch position-relative z-index-20" data-aos="fade-in">
+                    <div class="d-flex h-100 bg-dark rounded-3 shadow-lg card">
+                        <div class="card-header border-white-10 border-1 py-4 d-flex align-items-center">
+                            <span class="f-w-2 f-h-2 block bg-danger rounded-circle me-2"></span>
+                            <span class="f-w-2 f-h-2 block bg-warning rounded-circle me-2"></span>
+                            <span class="f-w-2 f-h-2 block bg-info rounded-circle"></span>
+                        </div>
+                        <div class="card-body" style="min-height: 280px;">
+                            <code class="highlight fs-8"
+                                data-typed='{"backSpeed":2, "strings": ["$&nbsp;insert&nbsp;crypto&nbsp;address&nbsp;0x135gh54...<br/><span class=\"text-success\">Request&nbsp;sent&nbsp;to&nbsp;TranSight&nbsp;API&nbsp;✅</span><br/><br/>$&nbsp;analyze&nbsp;address<br/><span class=\"text-success\">Risk&nbsp;Category:&nbsp;Ponzi Scammer,&nbsp;Networks:&nbsp;ETH/ERC-20,&nbsp;Assets:&nbsp;ETH&nbsp;1.24,&nbsp;USDT&nbsp;3240</span><br/><br/>$&nbsp;export&nbsp;report<br/><span class=\"text-success\">PDF&nbsp;report&nbsp;generated&nbsp;successfully&nbsp;🚀</span>"]}'></code>
+                        </div>
+                    </div>
+                </div>
+                <!-- / Hero Graphic-->
+
+            </div>
+        </div>
+        <!-- /hero Content-->
+
+        <!-- Logo Showcase-->
+        <div class="bg-primary py-8" data-aos="fade-in">
+            <p class="mb-0 text-center small fw-bolder tracking-wider text-uppercase text-white opacity-75">Trusted by
+                key players of industry</p>
+            <div class="mt-5">
+                <section class="marquee marquee-hover-pause">
+                    <div class="marquee-body">
+                        <div class="marquee-section animation-marquee-90">
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kbank">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kbank.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kakaobank">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kabank.svg" alt="Kakaobank">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kbbank">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kb.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="woori">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/woori.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Philips">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/hana.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="dunamu">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/dunamu.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Coinone">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/coinone.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Coocon">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/coocon.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Naver">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/naver.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="KakaoPay">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kapay.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="knpa">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/knpa.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kakao">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kakao.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="mexc">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/mexc.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Samsung">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/logo-7.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="marquee-section animation-marquee-90">
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kbank">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kbank.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kakaobank">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kabank.svg" alt="Kakaobank">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kbbank">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kb.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="woori">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/woori.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Philips">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/hana.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="dunamu">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/dunamu.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Coinone">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/coinone.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Coocon">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/coocon.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Naver">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/naver.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="KakaoPay">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kapay.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="knpa">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/knpa.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="kakao">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/kakao.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="mexc">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/mexc.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <div class="mx-5 f-w-24">
+                                <a class="d-block" href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Samsung">
+                                    <picture>
+                                        <img class="img-fluid d-table mx-auto" src="./assets/images/logos/logo-7.svg" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <!-- Logo Showcase-->
+
+        <!-- Integrations-->
+    <div class="bg-dark py-8" data-aos="fade-in" id="Corevalue">
+    <div class="container py-4">
+    <p class="mb-0 text-center small fw-bolder tracking-wider text-uppercase text-orange">Main Features</p>
+    <h3 class="text-white text-center mt-3 fs-1 mb-3 fw-bold" data-i18n="section.mainFeatures.title">주요 기술적 장점과 서비스</h3>
+    <p class="text-white opacity-50 text-center" data-i18n="section.mainFeatures.subtitle">
+        실시간 온체인데이터 분석과 자동화 및 전문화된 주체 식별 기술에 더불어 독자적인 자금 시각화까지
+    </p>
+
+    <div class="row gx-10 gy-7 mt-4">
+        <!-- Strength -->
+        <div class="col-12 col-sm-6 col-lg-4 d-flex flex-column align-items-center justify-content-center" data-aos="fade-in" data-aos-duration="500" data-aos-delay="000">
+            <picture class="d-block f-h-10">
+                <img class="h-100 w-auto" src="./assets/images/logos/AI-Platform.svg" alt="">
+            </picture>
+            <p class="text-white fs-4 fw-medium mb-2 mt-3" data-i18n="card.ai.title">AI 데이터 인텔리젼스</p>
+            <p class="text-white opacity-75 text-center fs-7" data-i18n="card.ai.desc">
+                2천만+ 고위험 주소와 8천만+ DASP 주소 식별 데이터로 국제 제재부터 국내 범죄까지 폭넓은 커버리지
+            </p>
+        </div>
+        <!-- /Strength -->
+        <!-- Strength -->
+        <div class="col-12 col-sm-6 col-lg-4 d-flex flex-column align-items-center justify-content-center" data-aos="fade-in" data-aos-duration="500" data-aos-delay="100">
+            <picture class="d-block f-h-10">
+                <img class="h-100 w-auto" src="./assets/images/logos/Cloud SQL.svg" alt="">
+            </picture>
+            <p class="text-white fs-4 fw-medium mb-2 mt-3"  data-i18n="card.ra.title">RA 위험평가 모델</p>
+            <p class="text-white opacity-75 text-center fs-7" data-i18n="card.ra.desc">
+                KPMG 공동 개발 가상자산 전용 RA 모델로 FATF 국제 기준과 국내 AML 규제를 완벽하게 커버리지
+            </p>
+        </div>
+        <!-- /Strength -->
+        <!-- Strength -->
+        <div class="col-12 col-sm-6 col-lg-4 d-flex flex-column align-items-center justify-content-center" data-aos="fade-in" data-aos-duration="500" data-aos-delay="200">
+            <picture class="d-block f-h-10">
+                <img class="h-100 w-auto" src="./assets/images/logos/Analytics Hub.svg" alt="">
+            </picture>
+            <p class="text-white fs-4 fw-medium mb-2 mt-3"  data-i18n="card.txmap.title">트랜잭션 맵</p>
+            <p class="text-white opacity-75 text-center fs-7"  data-i18n="card.txmap.desc">
+                빠르고 직관적인 자금흐름 추적에 최적화된 독자적인 트랜잭션 맵 엔진 및 맵 기술을 개발
+            </p>
+        </div>
+        <!-- /Strength -->
+        <!-- Strength -->
+        <div class="col-12 col-sm-6 col-lg-4 d-flex flex-column align-items-center justify-content-center" data-aos="fade-in" data-aos-duration="500" data-aos-delay="300">
+            <picture class="d-block f-h-10">
+                <img class="h-100 w-auto" src="./assets/images/logos/API.svg" alt="">
+            </picture>
+            <p class="text-white fs-4 fw-medium mb-2 mt-3" data-i18n="card.kyt.title">실시간 API KYT</p>
+            <p class="text-white opacity-75 text-center fs-7" data-i18n="card.kyt.desc">
+                단일/다건 조회 지원, VASP의 AML 컴플라이언스를 위해 최적화된 강력한 API
+            </p>
+        </div>
+        <!-- /Strength -->
+        <!-- Strength -->
+        <div class="col-12 col-sm-6 col-lg-4 d-flex flex-column align-items-center justify-content-center" data-aos="fade-in" data-aos-duration="500" data-aos-delay="400">
+            <picture class="d-block f-h-10">
+                <img class="h-100 w-auto" src="./assets/images/logos/Advanced Solutions Lab.svg" alt="">
+            </picture>
+            <p class="text-white fs-4 fw-medium mb-2 mt-3" data-i18n="card.iaan.title">기관 연합 AML 네트워크</p>
+            <p class="text-white opacity-75 text-center fs-7" data-i18n="card.iaan.desc">
+                IAAN 프로토콜로 법집행기관·VASP·금융기관 간 국경을 넘는 AML 공조 지원
+            </p>
+        </div>
+        <!-- /Strength -->
+        <!-- Strength -->
+        <div class="col-12 col-sm-6 col-lg-4 d-flex flex-column align-items-center justify-content-center" data-aos="fade-in" data-aos-duration="500" data-aos-delay="500">
+            <picture class="d-block f-h-10">
+                <img class="h-100 w-auto" src="./assets/images/logos/Certificate Authority Service.svg" alt="">
+            </picture>
+            <p class="text-white fs-4 fw-medium mb-2 mt-3" data-i18n="card.sec.title">보안 & 인프라</p>
+            <p class="text-white opacity-75 text-center fs-7" data-i18n="card.sec.desc">
+                전용 VPC, DR 센터, OTP 인증 기반 접근제어로 안정성과 신뢰성 보장
+            </p>
+        </div>
+        <!-- /Strength -->
+            </div>
+            </div>
+
+        </div>
+        <!-- / Integrations-->
+
+        <!-- Product Highlights-->
+        <div class="py-5 py-lg-10">
+
+            <!-- Highlight One-->
+            <div class="container py-5 py-lg-8">
+                <div class="row g-5 g-lg-10 d-flex align-items-center">
+
+                    <!-- Highlight One Image Section-->
+                    <div class="col-12 col-md-6 col-xl-5 offset-xl-1 position-relative" data-aos="fade-in">
+                        <picture class="position-relative z-index-20">
+                            <img class="img-fluid rounded-5" src="./assets/images/txmap.jpg"
+                                alt="HTML Bootstrap Template by Pixel Rocket">
+                        </picture>
+                        <div class="position-absolute bottom-5 end-0 z-index-30 d-none d-lg-block">
+                            <div
+                                class="p-3 bg-white shadow-lg rounded-3 f-w-60 mb-3 d-flex align-items-center me-0 ms-auto" data-aos="fade-right" data-aos-duration="400" data-aos-delay="450">
+                                <div class="position-relative me-4">
+                                    <picture class="position-relative z-index-0">
+                                        <img class="f-w-12 rounded-circle"
+                                            src="./assets/images/profile-small-2.jpeg" alt="HTML Bootstrap Template by Pixel Rocket">
+                                    </picture>
+                                    <span
+                                        class="position-absolute z-index-20 d-block f-w-3 f-h-3 border border-3 border-white bg-success rounded-circle bottom-0 end-8"></span>
+                                </div>
+                                <div class="lh-sm">
+                                    <small class="align-self-center fs-8">Intuitive Transaction map 👍 Easy to use and analyze even for newbees. </small>
+                                    <span class="fs-9 text-muted fw-medium mt-1 d-block">12 mins ago</span>
+                                </div>
+                            </div>
+                            <div
+                                class="p-3 bg-white shadow-lg rounded-3 f-w-56 mb-3 d-flex align-items-center me-0 ms-auto"  
+                                data-aos="fade-left" data-aos-duration="400" data-aos-delay="1500">
+                                <div class="position-relative me-4">
+                                    <picture class="position-relative z-index-0">
+                                        <img class="f-w-12 rounded-circle"
+                                            src="./assets/images/profile-small-3.jpeg" alt="HTML Bootstrap Template by Pixel Rocket">
+                                    </picture>
+                                    <span
+                                        class="position-absolute z-index-20 d-block f-w-3 f-h-3 border border-3 border-white bg-danger rounded-circle bottom-0 end-8"></span>
+                                </div>
+                                <div class="lh-1">
+                                    <small class="align-self-center fs-8 lh-sm">Unbelievable coverage for risk data especially for local crimes.</small>
+                                    <span class="fs-9 text-muted fw-medium mt-1 d-block">5 mins ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hightlight One SVG Shape-->
+                        <div class="d-none d-xl-block f-w-60 position-absolute top-n13 start-n3 opacity-75">
+                            <span class="d-block" data-aos="fade-in">
+                                <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411.39 411.39"><circle cx="355.89" cy="255.89" r="2.5" fill="none"/><circle cx="355.89" cy="55.89" r="2.5" fill="none"/><circle cx="305.89" cy="105.89" r="2.5" fill="none"/><circle cx="255.89" cy="155.89" r="2.5" fill="none"/><circle cx="305.89" cy="205.89" r="2.5" fill="none"/><circle cx="305.89" cy="405.89" r="2.5" fill="none"/><circle cx="405.89" cy="5.89" r="2.5" fill="none"/><circle cx="305.89" cy="305.89" r="2.5" fill="none"/><circle cx="205.89" cy="105.89" r="2.5" fill="none"/><circle cx="255.89" cy="255.89" r="2.5" fill="none"/><circle cx="205.89" cy="205.89" r="2.5" fill="none"/><circle cx="305.89" cy="5.89" r="2.5" fill="none"/><circle cx="355.89" cy="355.89" r="2.5" fill="none"/><circle cx="205.89" cy="405.89" r="2.5" fill="none"/><circle cx="205.89" cy="305.89" r="2.5" fill="none"/><circle cx="355.89" cy="155.89" r="2.5" fill="none"/><circle cx="405.89" cy="405.89" r="2.5" fill="none"/><circle cx="405.89" cy="205.89" r="2.5" fill="none"/><circle cx="405.89" cy="305.89" r="2.5" fill="none"/><circle cx="405.89" cy="105.89" r="2.5" fill="none"/><circle cx="5.89" cy="305.89" r="2.5" fill="none"/><circle cx="5.89" cy="5.89" r="2.5" fill="none"/><circle cx="55.89" cy="55.89" r="2.5" fill="none"/><circle cx="55.89" cy="155.89" r="2.5" fill="none"/><circle cx="55.89" cy="355.89" r="2.5" fill="none"/><circle cx="55.89" cy="255.89" r="2.5" fill="none"/><circle cx="155.89" cy="55.89" r="2.5" fill="none"/><circle cx="105.89" cy="305.89" r="2.5" fill="none"/><circle cx="105.89" cy="205.89" r="2.5" fill="none"/><circle cx="105.89" cy="105.89" r="2.5" fill="none"/><circle cx="205.89" cy="5.89" r="2.5" fill="none"/><circle cx="255.89" cy="355.89" r="2.5" fill="none"/><circle cx="105.89" cy="405.89" r="2.5" fill="none"/><circle cx="255.89" cy="55.89" r="2.5" fill="none"/><circle cx="105.89" cy="5.89" r="2.5" fill="none"/><circle cx="5.89" cy="205.89" r="2.5" fill="none"/><circle cx="5.89" cy="405.89" r="2.5" fill="none"/><circle cx="155.89" cy="355.89" r="2.5" fill="none"/><circle cx="155.89" cy="255.89" r="2.5" fill="none"/><circle cx="155.89" cy="155.89" r="2.5" fill="none"/><circle cx="5.89" cy="105.89" r="2.5" fill="none"/><path d="M5.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,5.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,5.89,3.39Z" fill="#bcbcbc"/><path d="M55.89,50.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,50.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,58.39Z" fill="#bcbcbc"/><path d="M155.89,61.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,61.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,53.39Z" fill="#bcbcbc"/><path d="M255.89,50.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,50.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,58.39Z" fill="#bcbcbc"/><path d="M355.89,50.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,50.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,58.39Z" fill="#bcbcbc"/><path d="M55.89,150.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,150.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,158.39Z" fill="#bcbcbc"/><path d="M155.89,161.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,161.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,153.39Z" fill="#bcbcbc"/><path d="M255.89,150.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,150.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,158.39Z" fill="#bcbcbc"/><path d="M355.89,150.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,150.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,158.39Z" fill="#bcbcbc"/><path d="M55.89,250.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,250.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,258.39Z" fill="#bcbcbc"/><path d="M155.89,261.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,261.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,253.39Z" fill="#bcbcbc"/><path d="M255.89,250.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,250.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,258.39Z" fill="#bcbcbc"/><path d="M355.89,250.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,250.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,258.39Z" fill="#bcbcbc"/><path d="M55.89,350.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,350.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,358.39Z" fill="#bcbcbc"/><path d="M155.89,361.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,361.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,353.39Z" fill="#bcbcbc"/><path d="M255.89,350.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,350.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,358.39Z" fill="#bcbcbc"/><path d="M355.89,350.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,350.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,358.39Z" fill="#bcbcbc"/><path d="M105.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,105.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,105.89,3.39Z" fill="#bcbcbc"/><path d="M205.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,205.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,205.89,3.39Z" fill="#bcbcbc"/><path d="M305.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,305.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,305.89,3.39Z" fill="#bcbcbc"/><path d="M405.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,405.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,405.89,3.39Z" fill="#bcbcbc"/><path d="M5.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,108.39Z" fill="#bcbcbc"/><path d="M105.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,108.39Z" fill="#bcbcbc"/><path d="M205.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,108.39Z" fill="#bcbcbc"/><path d="M305.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,108.39Z" fill="#bcbcbc"/><path d="M405.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,108.39Z" fill="#bcbcbc"/><path d="M5.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,208.39Z" fill="#bcbcbc"/><path d="M105.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,208.39Z" fill="#bcbcbc"/><path d="M205.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,208.39Z"/><path d="M305.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,208.39Z" fill="#bcbcbc"/><path d="M405.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,208.39Z" fill="#bcbcbc"/><path d="M5.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,308.39Z" fill="#bcbcbc"/><path d="M105.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,308.39Z" fill="#bcbcbc"/><path d="M205.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,308.39Z" fill="#bcbcbc"/><path d="M305.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,308.39Z" fill="#bcbcbc"/><path d="M405.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,308.39Z" fill="#bcbcbc"/><path d="M5.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,408.39Z" fill="#bcbcbc"/><path d="M105.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,408.39Z" fill="#bcbcbc"/><path d="M205.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,408.39Z" fill="#bcbcbc"/><path d="M305.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,408.39Z" fill="#bcbcbc"/><path d="M405.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,408.39Z" fill="#bcbcbc"/><rect x="152.24" y="100.37" width="3" height="4.75" transform="translate(-27.62 138.8) rotate(-45)"/><rect x="157.72" y="105.84" width="3" height="4.75" transform="translate(-29.89 144.28) rotate(-45)"/><rect x="151.37" y="106.72" width="4.75" height="3" transform="translate(-31.49 140.41) rotate(-45)"/><rect x="156.84" y="101.24" width="4.75" height="3" transform="translate(-26.02 142.67) rotate(-45)"/><rect x="154.98" y="103.98" width="3" height="3" transform="translate(-28.75 141.54) rotate(-45)"/><rect x="256.72" y="105.84" width="3" height="4.75" transform="translate(-0.89 214.28) rotate(-45)"/><rect x="251.24" y="100.37" width="3" height="4.75" transform="translate(1.38 208.8) rotate(-45)"/><rect x="255.84" y="101.24" width="4.75" height="3" transform="translate(2.98 212.68) rotate(-45)"/><rect x="250.37" y="106.72" width="4.75" height="3" transform="translate(-2.5 210.4) rotate(-45)"/><rect x="253.98" y="103.98" width="3" height="3" transform="translate(0.25 211.55) rotate(-45)"/><rect x="355.72" y="105.84" width="3" height="4.75" transform="translate(28.11 284.29) rotate(-45)"/><rect x="350.24" y="100.37" width="3" height="4.75" transform="translate(30.37 278.81) rotate(-45)"/><rect x="354.84" y="101.24" width="4.75" height="3" transform="translate(31.98 282.68) rotate(-45)"/><rect x="349.37" y="106.72" width="4.75" height="3" transform="translate(26.5 280.4) rotate(-45)"/><rect x="352.98" y="103.98" width="3" height="3" transform="translate(29.24 281.55) rotate(-45)"/><rect x="51.24" y="100.37" width="3" height="4.75" transform="translate(-57.2 67.38) rotate(-45)"/><rect x="56.72" y="105.84" width="3" height="4.75" transform="translate(-59.47 72.86) rotate(-45)"/><rect x="55.84" y="101.24" width="4.75" height="3" transform="translate(-55.6 71.26) rotate(-45)"/><rect x="50.37" y="106.72" width="4.75" height="3" transform="translate(-61.07 68.98) rotate(-45)"/><rect x="53.98" y="103.98" width="3" height="3" transform="translate(-58.34 70.12) rotate(-45)"/><rect x="152.24" y="0.37" width="3" height="4.75" transform="translate(43.09 109.51) rotate(-45)"/><rect x="157.72" y="5.84" width="3" height="4.75" transform="translate(40.82 114.99) rotate(-45)"/><rect x="156.84" y="1.24" width="4.75" height="3" transform="translate(44.7 113.38) rotate(-45)"/><rect x="151.37" y="6.72" width="4.75" height="3" transform="translate(39.22 111.11) rotate(-45)"/><rect x="154.98" y="3.98" width="3" height="3" transform="translate(41.96 112.25) rotate(-45)"/><rect x="251.24" y="0.37" width="3" height="4.75" transform="translate(72.09 179.52) rotate(-45)"/><rect x="256.72" y="5.84" width="3" height="4.75" transform="translate(69.82 184.99) rotate(-45)"/><rect x="250.37" y="6.72" width="4.75" height="3" transform="translate(68.21 181.11) rotate(-45)"/><rect x="255.84" y="1.24" width="4.75" height="3" transform="translate(73.69 183.39) rotate(-45)"/><rect x="253.98" y="3.98" width="3" height="3" transform="translate(70.96 182.26) rotate(-45)"/><rect x="350.24" y="0.37" width="3" height="4.75" transform="translate(101.09 249.52) rotate(-45)"/><rect x="355.72" y="5.84" width="3" height="4.75" transform="translate(98.82 255) rotate(-45)"/><rect x="349.37" y="6.72" width="4.75" height="3" transform="translate(97.21 251.12) rotate(-45)"/><rect x="354.84" y="1.24" width="4.75" height="3" transform="translate(102.69 253.39) rotate(-45)"/><rect x="352.98" y="3.98" width="3" height="3" transform="translate(99.96 252.26) rotate(-45)"/><rect x="1.24" y="50.37" width="3" height="4.75" transform="translate(-36.49 17.38) rotate(-45)"/><rect x="6.72" y="55.84" width="3" height="4.75" transform="translate(-38.76 22.86) rotate(-45)"/><rect x="0.37" y="56.72" width="4.75" height="3" transform="translate(-40.36 18.99) rotate(-45)"/><rect x="5.84" y="51.24" width="4.75" height="3" transform="translate(-34.89 21.26) rotate(-45)"/><rect x="3.98" y="53.98" width="3" height="3" transform="translate(-37.62 20.12) rotate(-45)"/><rect x="101.24" y="50.37" width="3" height="4.75" transform="translate(-7.2 88.09) rotate(-45)"/><rect x="106.72" y="55.84" width="3" height="4.75" transform="translate(-9.47 93.57) rotate(-45)"/><rect x="105.84" y="51.24" width="4.75" height="3" transform="translate(-5.6 91.97) rotate(-45)"/><rect x="100.37" y="56.72" width="4.75" height="3" transform="translate(-11.07 89.69) rotate(-45)"/><rect x="103.98" y="53.98" width="3" height="3" transform="translate(-8.33 90.84) rotate(-45)"/><rect x="206.72" y="55.84" width="3" height="4.75" transform="translate(19.82 164.28) rotate(-45)"/><rect x="201.24" y="50.37" width="3" height="4.75" transform="translate(22.09 158.8) rotate(-45)"/><rect x="200.37" y="56.72" width="4.75" height="3" transform="translate(18.21 160.4) rotate(-45)"/><rect x="205.84" y="51.24" width="4.75" height="3" transform="translate(23.69 162.68) rotate(-45)"/><rect x="203.98" y="53.98" width="3" height="3" transform="translate(20.96 161.55) rotate(-45)"/><rect x="301.24" y="50.37" width="3" height="4.75" transform="translate(51.38 229.52) rotate(-45)"/><rect x="306.72" y="55.84" width="3" height="4.75" transform="translate(49.11 234.99) rotate(-45)"/><rect x="300.37" y="56.72" width="4.75" height="3" transform="translate(47.5 231.11) rotate(-45)"/><rect x="305.84" y="51.24" width="4.75" height="3" transform="translate(52.98 233.39) rotate(-45)"/><rect x="303.98" y="53.98" width="3" height="3" transform="translate(50.25 232.26) rotate(-45)"/><rect x="406.72" y="55.84" width="3" height="4.75" transform="translate(78.4 305.7) rotate(-45)"/><rect x="401.24" y="50.37" width="3" height="4.75" transform="translate(80.67 300.23) rotate(-45)"/><rect x="400.37" y="56.72" width="4.75" height="3" transform="translate(76.79 301.82) rotate(-45)"/><rect x="405.84" y="51.24" width="4.75" height="3" transform="translate(82.27 304.1) rotate(-45)"/><rect x="403.98" y="53.98" width="3" height="3" transform="translate(79.54 302.97) rotate(-45)"/><rect x="1.24" y="150.37" width="3" height="4.75" transform="translate(-107.2 46.67) rotate(-45)"/><rect x="6.72" y="155.84" width="3" height="4.75" transform="translate(-109.47 52.15) rotate(-45)"/><rect x="0.37" y="156.72" width="4.75" height="3" transform="translate(-111.07 48.27) rotate(-45)"/><rect x="5.84" y="151.24" width="4.75" height="3" transform="translate(-105.6 50.55) rotate(-45)"/><rect x="3.98" y="153.98" width="3" height="3" transform="translate(-108.34 49.41) rotate(-45)"/><rect x="101.24" y="150.37" width="3" height="4.75" transform="translate(-77.91 117.38) rotate(-45)"/><rect x="106.72" y="155.84" width="3" height="4.75" transform="translate(-80.18 122.86) rotate(-45)"/><rect x="100.37" y="156.72" width="4.75" height="3" transform="translate(-81.78 118.98) rotate(-45)"/><rect x="105.84" y="151.24" width="4.75" height="3" transform="translate(-76.31 121.26) rotate(-45)"/><rect x="103.98" y="153.98" width="3" height="3" transform="translate(-79.05 120.13) rotate(-45)"/><rect x="206.72" y="155.84" width="3" height="4.75" transform="translate(-50.89 193.57) rotate(-45)"/><rect x="201.24" y="150.37" width="3" height="4.75" transform="translate(-48.62 188.09) rotate(-45)"/><rect x="200.37" y="156.72" width="4.75" height="3" transform="translate(-52.5 189.69) rotate(-45)"/><rect x="205.84" y="151.24" width="4.75" height="3" transform="translate(-47.02 191.97) rotate(-45)"/><rect x="203.98" y="153.98" width="3" height="3" transform="translate(-49.76 190.84) rotate(-45)"/><rect x="306.72" y="155.84" width="3" height="4.75" transform="translate(-21.6 264.28) rotate(-45)"/><rect x="301.24" y="150.37" width="3" height="4.75" transform="translate(-19.33 258.8) rotate(-45)"/><rect x="305.84" y="151.24" width="4.75" height="3" transform="translate(-17.73 262.68) rotate(-45)"/><rect x="300.37" y="156.72" width="4.75" height="3" transform="translate(-23.21 260.4) rotate(-45)"/><rect x="303.98" y="153.98" width="3" height="3" transform="translate(-20.46 261.55) rotate(-45)"/><rect x="406.72" y="155.84" width="3" height="4.75" transform="translate(7.69 334.99) rotate(-45)"/><rect x="401.24" y="150.37" width="3" height="4.75" transform="translate(9.96 329.52) rotate(-45)"/><rect x="400.37" y="156.72" width="4.75" height="3" transform="translate(6.08 331.11) rotate(-45)"/><rect x="405.84" y="151.24" width="4.75" height="3" transform="translate(11.56 333.39) rotate(-45)"/><rect x="403.98" y="153.98" width="3" height="3" transform="translate(8.83 332.26) rotate(-45)"/><rect x="1.24" y="250.37" width="3" height="4.75" transform="translate(-177.91 75.96) rotate(-45)"/><rect x="6.72" y="255.84" width="3" height="4.75" transform="translate(-180.18 81.44) rotate(-45)"/><rect x="5.84" y="251.24" width="4.75" height="3" transform="translate(-176.31 79.83) rotate(-45)"/><rect x="0.37" y="256.72" width="4.75" height="3" transform="translate(-181.78 77.56) rotate(-45)"/><rect x="3.98" y="253.98" width="3" height="3" transform="translate(-179.05 78.7) rotate(-45)"/><rect x="101.24" y="250.37" width="3" height="4.75" transform="translate(-148.62 146.67) rotate(-45)"/><rect x="106.72" y="255.84" width="3" height="4.75" transform="translate(-150.89 152.15) rotate(-45)"/><rect x="105.84" y="251.24" width="4.75" height="3" transform="translate(-147.02 150.55) rotate(-45)"/><rect x="100.37" y="256.72" width="4.75" height="3" transform="translate(-152.49 148.27) rotate(-45)"/><rect x="103.98" y="253.98" width="3" height="3" transform="translate(-149.76 149.42) rotate(-45)"/><rect x="201.24" y="250.37" width="3" height="4.75" transform="translate(-119.33 217.38) rotate(-45)"/><rect x="206.72" y="255.84" width="3" height="4.75" transform="translate(-121.6 222.86) rotate(-45)"/><rect x="200.37" y="256.72" width="4.75" height="3" transform="translate(-123.2 218.98) rotate(-45)"/><rect x="205.84" y="251.24" width="4.75" height="3" transform="translate(-117.73 221.26) rotate(-45)"/><rect x="203.98" y="253.98" width="3" height="3" transform="translate(-120.47 220.13) rotate(-45)"/><rect x="301.24" y="250.37" width="3" height="4.75" transform="translate(-90.04 288.09) rotate(-45)"/><rect x="306.72" y="255.84" width="3" height="4.75" transform="translate(-92.31 293.57) rotate(-45)"/><rect x="305.84" y="251.24" width="4.75" height="3" transform="translate(-88.44 291.97) rotate(-45)"/><rect x="300.37" y="256.72" width="4.75" height="3" transform="translate(-93.92 289.69) rotate(-45)"/><rect x="303.98" y="253.98" width="3" height="3" transform="translate(-91.18 290.84) rotate(-45)"/><rect x="401.24" y="250.37" width="3" height="4.75" transform="translate(-60.75 358.8) rotate(-45)"/><rect x="406.72" y="255.84" width="3" height="4.75" transform="translate(-63.02 364.28) rotate(-45)"/><rect x="400.37" y="256.72" width="4.75" height="3" transform="translate(-64.63 360.39) rotate(-45)"/><rect x="405.84" y="251.24" width="4.75" height="3" transform="translate(-59.15 362.68) rotate(-45)"/><rect x="403.98" y="253.98" width="3" height="3" transform="translate(-61.89 361.55) rotate(-45)"/><rect x="6.72" y="355.84" width="3" height="4.75" transform="translate(-250.89 110.73) rotate(-45)"/><rect x="1.24" y="350.37" width="3" height="4.75" transform="translate(-248.62 105.25) rotate(-45)"/><rect x="0.37" y="356.72" width="4.75" height="3" transform="translate(-252.49 106.85) rotate(-45)"/><rect x="5.84" y="351.24" width="4.75" height="3" transform="translate(-247.02 109.12) rotate(-45)"/><rect x="3.98" y="353.98" width="3" height="3" transform="translate(-249.76 108) rotate(-45)"/><rect x="106.72" y="355.84" width="3" height="4.75" transform="translate(-221.6 181.44) rotate(-45)"/><rect x="101.24" y="350.37" width="3" height="4.75" transform="translate(-219.33 175.96) rotate(-45)"/><rect x="100.37" y="356.72" width="4.75" height="3" transform="translate(-223.2 177.56) rotate(-45)"/><rect x="105.84" y="351.24" width="4.75" height="3" transform="translate(-217.73 179.83) rotate(-45)"/><rect x="103.98" y="353.98" width="3" height="3" transform="translate(-220.47 178.71) rotate(-45)"/><rect x="206.72" y="355.84" width="3" height="4.75" transform="translate(-192.31 252.15) rotate(-45)"/><rect x="201.24" y="350.37" width="3" height="4.75" transform="translate(-190.04 246.67) rotate(-45)"/><rect x="205.84" y="351.24" width="4.75" height="3" transform="translate(-188.44 250.55) rotate(-45)"/><rect x="200.37" y="356.72" width="4.75" height="3" transform="translate(-193.91 248.26) rotate(-45)"/><rect x="203.98" y="353.98" width="3" height="3" transform="translate(-191.18 249.42) rotate(-45)"/><rect x="301.24" y="350.37" width="3" height="4.75" transform="translate(-160.75 317.38) rotate(-45)"/><rect x="306.72" y="355.84" width="3" height="4.75" transform="translate(-163.02 322.86) rotate(-45)"/><rect x="300.37" y="356.72" width="4.75" height="3" transform="translate(-164.63 318.97) rotate(-45)"/><rect x="305.84" y="351.24" width="4.75" height="3" transform="translate(-159.15 321.26) rotate(-45)"/><rect x="303.98" y="353.98" width="3" height="3" transform="translate(-161.89 320.13) rotate(-45)"/><rect x="406.72" y="355.84" width="3" height="4.75" transform="translate(-133.73 393.57) rotate(-45)"/><rect x="401.24" y="350.37" width="3" height="4.75" transform="translate(-131.46 388.09) rotate(-45)"/><rect x="405.84" y="351.24" width="4.75" height="3" transform="translate(-129.86 391.97) rotate(-45)"/><rect x="400.37" y="356.72" width="4.75" height="3" transform="translate(-135.34 389.68) rotate(-45)"/><rect x="403.98" y="353.98" width="3" height="3" transform="translate(-132.6 390.85) rotate(-45)"/><rect x="51.24" y="0.37" width="3" height="4.75" transform="translate(13.51 38.09) rotate(-45)"/><rect x="56.72" y="5.84" width="3" height="4.75" transform="translate(11.24 43.57) rotate(-45)"/><rect x="55.84" y="1.24" width="4.75" height="3" transform="translate(15.11 41.97) rotate(-45)"/><rect x="50.37" y="6.72" width="4.75" height="3" transform="translate(9.64 39.7) rotate(-45)"/><rect x="53.98" y="3.98" width="3" height="3" transform="translate(12.38 40.83) rotate(-45)"/><rect x="152.24" y="200.37" width="3" height="4.75" transform="translate(-98.33 168.09) rotate(-45)"/><rect x="157.72" y="205.84" width="3" height="4.75" transform="translate(-100.6 173.57) rotate(-45)"/><rect x="151.37" y="206.72" width="4.75" height="3" transform="translate(-102.2 169.69) rotate(-45)"/><rect x="156.84" y="201.24" width="4.75" height="3" transform="translate(-96.72 171.95) rotate(-45)"/><rect x="154.98" y="203.98" width="3" height="3" transform="translate(-99.46 170.83) rotate(-45)"/><rect x="256.72" y="205.84" width="3" height="4.75" transform="translate(-71.6 243.57) rotate(-45)"/><rect x="251.24" y="200.37" width="3" height="4.75" transform="translate(-69.33 238.09) rotate(-45)"/><rect x="250.37" y="206.72" width="4.75" height="3" transform="translate(-73.21 239.69) rotate(-45)"/><rect x="255.84" y="201.24" width="4.75" height="3" transform="translate(-67.73 241.97) rotate(-45)"/><rect x="253.98" y="203.98" width="3" height="3" transform="translate(-70.47 240.84) rotate(-45)"/><rect x="350.24" y="200.37" width="3" height="4.75" transform="translate(-40.34 308.1) rotate(-45)"/><rect x="355.72" y="205.84" width="3" height="4.75" transform="translate(-42.6 313.57) rotate(-45)"/><rect x="354.84" y="201.24" width="4.75" height="3" transform="translate(-38.73 311.97) rotate(-45)"/><rect x="349.37" y="206.72" width="4.75" height="3" transform="translate(-44.21 309.69) rotate(-45)"/><rect x="352.98" y="203.98" width="3" height="3" transform="translate(-41.47 310.85) rotate(-45)"/><rect x="51.24" y="200.37" width="3" height="4.75" transform="translate(-127.91 96.67) rotate(-45)"/><rect x="56.72" y="205.84" width="3" height="4.75" transform="translate(-130.18 102.15) rotate(-45)"/><rect x="50.37" y="206.72" width="4.75" height="3" transform="translate(-131.78 98.27) rotate(-45)"/><rect x="55.84" y="201.24" width="4.75" height="3" transform="translate(-126.31 100.55) rotate(-45)"/><rect x="53.98" y="203.98" width="3" height="3" transform="translate(-129.05 99.42) rotate(-45)"/><rect x="152.24" y="300.37" width="3" height="4.75" transform="translate(-169.04 197.38) rotate(-45)"/><rect x="157.72" y="305.84" width="3" height="4.75" transform="translate(-171.31 202.86) rotate(-45)"/><rect x="156.84" y="301.24" width="4.75" height="3" transform="translate(-167.43 201.24) rotate(-45)"/><rect x="151.37" y="306.72" width="4.75" height="3" transform="translate(-172.91 198.98) rotate(-45)"/><rect x="154.98" y="303.98" width="3" height="3" transform="translate(-170.17 200.12) rotate(-45)"/><rect x="256.72" y="305.84" width="3" height="4.75" transform="translate(-142.31 272.86) rotate(-45)"/><rect x="251.24" y="300.37" width="3" height="4.75" transform="translate(-140.04 267.38) rotate(-45)"/><rect x="250.37" y="306.72" width="4.75" height="3" transform="translate(-143.91 268.98) rotate(-45)"/><rect x="255.84" y="301.24" width="4.75" height="3" transform="translate(-138.44 271.26) rotate(-45)"/><rect x="253.98" y="303.98" width="3" height="3" transform="translate(-141.18 270.13) rotate(-45)"/><rect x="355.72" y="305.84" width="3" height="4.75" transform="translate(-113.32 342.86) rotate(-45)"/><rect x="350.24" y="300.37" width="3" height="4.75" transform="translate(-111.05 337.39) rotate(-45)"/><rect x="349.37" y="306.72" width="4.75" height="3" transform="translate(-114.92 338.98) rotate(-45)"/><rect x="354.84" y="301.24" width="4.75" height="3" transform="translate(-109.44 341.26) rotate(-45)"/><rect x="352.98" y="303.98" width="3" height="3" transform="translate(-112.18 340.14) rotate(-45)"/><rect x="56.72" y="305.84" width="3" height="4.75" transform="translate(-200.89 131.44) rotate(-45)"/><rect x="51.24" y="300.37" width="3" height="4.75" transform="translate(-198.62 125.96) rotate(-45)"/><rect x="55.84" y="301.24" width="4.75" height="3" transform="translate(-197.02 129.83) rotate(-45)"/><rect x="50.37" y="306.72" width="4.75" height="3" transform="translate(-202.49 127.56) rotate(-45)"/><rect x="53.98" y="303.98" width="3" height="3" transform="translate(-199.76 128.71) rotate(-45)"/><rect x="157.72" y="405.84" width="3" height="4.75" transform="translate(-242.02 232.15) rotate(-45)"/><rect x="152.24" y="400.37" width="3" height="4.75" transform="translate(-239.75 226.67) rotate(-45)"/><rect x="151.37" y="406.72" width="4.75" height="3" transform="translate(-243.62 228.27) rotate(-45)"/><rect x="156.84" y="401.24" width="4.75" height="3" transform="translate(-238.14 230.52) rotate(-45)"/><rect x="154.98" y="403.98" width="3" height="3" transform="translate(-240.88 229.41) rotate(-45)"/><rect x="256.72" y="405.84" width="3" height="4.75" transform="translate(-213.02 302.15) rotate(-45)"/><rect x="251.24" y="400.37" width="3" height="4.75" transform="translate(-210.75 296.67) rotate(-45)"/><rect x="250.37" y="406.72" width="4.75" height="3" transform="translate(-214.62 298.26) rotate(-45)"/><rect x="255.84" y="401.24" width="4.75" height="3" transform="translate(-209.15 300.55) rotate(-45)"/><rect x="253.98" y="403.98" width="3" height="3" transform="translate(-211.89 299.42) rotate(-45)"/><rect x="350.24" y="400.37" width="3" height="4.75" transform="translate(-181.76 366.68) rotate(-45)"/><rect x="355.72" y="405.84" width="3" height="4.75" transform="translate(-184.03 372.15) rotate(-45)"/><rect x="349.37" y="406.72" width="4.75" height="3" transform="translate(-185.63 368.26) rotate(-45)"/><rect x="354.84" y="401.24" width="4.75" height="3" transform="translate(-180.15 370.55) rotate(-45)"/><rect x="352.98" y="403.98" width="3" height="3" transform="translate(-182.89 369.43) rotate(-45)"/><rect x="51.24" y="400.37" width="3" height="4.75" transform="translate(-269.33 155.25) rotate(-45)"/><rect x="56.72" y="405.84" width="3" height="4.75" transform="translate(-271.6 160.73) rotate(-45)"/><rect x="50.37" y="406.72" width="4.75" height="3" transform="translate(-273.2 156.85) rotate(-45)"/><rect x="55.84" y="401.24" width="4.75" height="3" transform="translate(-267.73 159.12) rotate(-45)"/><rect x="53.98" y="403.98" width="3" height="3" transform="translate(-270.47 158) rotate(-45)"/></svg>                            </span>
+                        </div>
+                        <!-- /Hightlight One SVG Shape-->
+                    </div>
+                    <!-- /Highlight One Image Section-->
+
+                    <!-- Highlight One Text Section-->
+                    <div class="col-12 col-md-6 col-xl-5 offset-xl-1 position-relative" data-aos="fade-in">
+                        <div class="position-relative z-index-20">
+                            <p class="mb-0 small fw-bolder tracking-wider text-uppercase text-primary">TranSight Transaction Map</p>
+                            <h4 class="fs-1 fw-bold mb-4 mt-3" data-i18n="view.1.title">쉽고 직관적인 분석,<br>압도적 데이터 커버리지</h4>
+                            <p class="text-muted" data-i18n="view.1.desc">
+                                트랜사이트의 트랜잭션 맵은 누구나 직관적으로 자금 흐름을 파악할 수 있도록 설계되었습니다. 
+                                방대한 고위험 주소 데이터와 네트워크 커버리지를 기반으로, 복잡한 패턴도 손쉽게 분석할 수 있습니다.
+                            </p>
+                            <a href="#" class="btn btn-link px-0 me-3 fw-medium text-decoration-none mt-4" role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer" data-i18n="view.1.btn">자세히 알아보기 &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- /Highlight One Text Section-->
+
+                </div>
+            </div>
+            <!-- /Hightlight One-->
+
+            <!-- Highlight Two-->
+            <div class="container py-5 py-lg-8">
+                <div class="row g-5 g-lg-10 d-flex align-items-center flex-row-reverse">
+
+                    <!-- Highlight Two Image Section-->
+                    <div class="col-12 col-md-6 col-xl-5 offset-xl-1 position-relative" data-aos="fade-in">
+                        <picture class="position-relative z-index-20">
+                            <img class="img-fluid rounded-5" src="./assets/images/txpanel.png"
+                                alt="HTML Bootstrap Template by Pixel Rocket">
+                        </picture>
+
+                        <!-- Hightlight Two SVG Shape-->
+                        <div class="d-none d-xl-block f-w-60 position-absolute top-n13 end-n3 opacity-75">
+                            <span class="d-block">
+                                <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411.39 411.39"><circle cx="355.89" cy="255.89" r="2.5" fill="none"/><circle cx="355.89" cy="55.89" r="2.5" fill="none"/><circle cx="305.89" cy="105.89" r="2.5" fill="none"/><circle cx="255.89" cy="155.89" r="2.5" fill="none"/><circle cx="305.89" cy="205.89" r="2.5" fill="none"/><circle cx="305.89" cy="405.89" r="2.5" fill="none"/><circle cx="405.89" cy="5.89" r="2.5" fill="none"/><circle cx="305.89" cy="305.89" r="2.5" fill="none"/><circle cx="205.89" cy="105.89" r="2.5" fill="none"/><circle cx="255.89" cy="255.89" r="2.5" fill="none"/><circle cx="205.89" cy="205.89" r="2.5" fill="none"/><circle cx="305.89" cy="5.89" r="2.5" fill="none"/><circle cx="355.89" cy="355.89" r="2.5" fill="none"/><circle cx="205.89" cy="405.89" r="2.5" fill="none"/><circle cx="205.89" cy="305.89" r="2.5" fill="none"/><circle cx="355.89" cy="155.89" r="2.5" fill="none"/><circle cx="405.89" cy="405.89" r="2.5" fill="none"/><circle cx="405.89" cy="205.89" r="2.5" fill="none"/><circle cx="405.89" cy="305.89" r="2.5" fill="none"/><circle cx="405.89" cy="105.89" r="2.5" fill="none"/><circle cx="5.89" cy="305.89" r="2.5" fill="none"/><circle cx="5.89" cy="5.89" r="2.5" fill="none"/><circle cx="55.89" cy="55.89" r="2.5" fill="none"/><circle cx="55.89" cy="155.89" r="2.5" fill="none"/><circle cx="55.89" cy="355.89" r="2.5" fill="none"/><circle cx="55.89" cy="255.89" r="2.5" fill="none"/><circle cx="155.89" cy="55.89" r="2.5" fill="none"/><circle cx="105.89" cy="305.89" r="2.5" fill="none"/><circle cx="105.89" cy="205.89" r="2.5" fill="none"/><circle cx="105.89" cy="105.89" r="2.5" fill="none"/><circle cx="205.89" cy="5.89" r="2.5" fill="none"/><circle cx="255.89" cy="355.89" r="2.5" fill="none"/><circle cx="105.89" cy="405.89" r="2.5" fill="none"/><circle cx="255.89" cy="55.89" r="2.5" fill="none"/><circle cx="105.89" cy="5.89" r="2.5" fill="none"/><circle cx="5.89" cy="205.89" r="2.5" fill="none"/><circle cx="5.89" cy="405.89" r="2.5" fill="none"/><circle cx="155.89" cy="355.89" r="2.5" fill="none"/><circle cx="155.89" cy="255.89" r="2.5" fill="none"/><circle cx="155.89" cy="155.89" r="2.5" fill="none"/><circle cx="5.89" cy="105.89" r="2.5" fill="none"/><path d="M5.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,5.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,5.89,3.39Z" fill="#bcbcbc"/><path d="M55.89,50.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,50.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,58.39Z" fill="#bcbcbc"/><path d="M155.89,61.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,61.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,53.39Z" fill="#bcbcbc"/><path d="M255.89,50.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,50.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,58.39Z" fill="#bcbcbc"/><path d="M355.89,50.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,50.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,58.39Z" fill="#bcbcbc"/><path d="M55.89,150.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,150.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,158.39Z" fill="#bcbcbc"/><path d="M155.89,161.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,161.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,153.39Z" fill="#bcbcbc"/><path d="M255.89,150.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,150.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,158.39Z" fill="#bcbcbc"/><path d="M355.89,150.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,150.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,158.39Z" fill="#bcbcbc"/><path d="M55.89,250.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,250.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,258.39Z" fill="#bcbcbc"/><path d="M155.89,261.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,261.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,253.39Z" fill="#bcbcbc"/><path d="M255.89,250.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,250.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,258.39Z" fill="#bcbcbc"/><path d="M355.89,250.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,250.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,258.39Z" fill="#bcbcbc"/><path d="M55.89,350.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,55.89,350.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,55.89,358.39Z" fill="#bcbcbc"/><path d="M155.89,361.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,155.89,361.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,155.89,353.39Z" fill="#bcbcbc"/><path d="M255.89,350.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,255.89,350.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,255.89,358.39Z" fill="#bcbcbc"/><path d="M355.89,350.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,355.89,350.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,355.89,358.39Z" fill="#bcbcbc"/><path d="M105.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,105.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,105.89,3.39Z" fill="#bcbcbc"/><path d="M205.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,205.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,205.89,3.39Z" fill="#bcbcbc"/><path d="M305.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,305.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,305.89,3.39Z" fill="#bcbcbc"/><path d="M405.89,11.39a5.5,5.5,0,1,0-5.5-5.5A5.5,5.5,0,0,0,405.89,11.39Zm0-8a2.5,2.5,0,1,1-2.5,2.5A2.5,2.5,0,0,1,405.89,3.39Z" fill="#bcbcbc"/><path d="M5.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,108.39Z" fill="#bcbcbc"/><path d="M105.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,108.39Z" fill="#bcbcbc"/><path d="M205.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,108.39Z" fill="#bcbcbc"/><path d="M305.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,108.39Z" fill="#bcbcbc"/><path d="M405.89,100.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,100.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,108.39Z" fill="#bcbcbc"/><path d="M5.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,208.39Z" fill="#bcbcbc"/><path d="M105.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,208.39Z" fill="#bcbcbc"/><path d="M205.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,208.39Z"/><path d="M305.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,208.39Z" fill="#bcbcbc"/><path d="M405.89,200.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,200.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,208.39Z" fill="#bcbcbc"/><path d="M5.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,308.39Z" fill="#bcbcbc"/><path d="M105.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,308.39Z" fill="#bcbcbc"/><path d="M205.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,308.39Z" fill="#bcbcbc"/><path d="M305.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,308.39Z" fill="#bcbcbc"/><path d="M405.89,300.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,300.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,308.39Z" fill="#bcbcbc"/><path d="M5.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,5.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,5.89,408.39Z" fill="#bcbcbc"/><path d="M105.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,105.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,105.89,408.39Z" fill="#bcbcbc"/><path d="M205.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,205.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,205.89,408.39Z" fill="#bcbcbc"/><path d="M305.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,305.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,305.89,408.39Z" fill="#bcbcbc"/><path d="M405.89,400.39a5.5,5.5,0,1,0,5.5,5.5A5.51,5.51,0,0,0,405.89,400.39Zm0,8a2.5,2.5,0,1,1,2.5-2.5A2.51,2.51,0,0,1,405.89,408.39Z" fill="#bcbcbc"/><rect x="152.24" y="100.37" width="3" height="4.75" transform="translate(-27.62 138.8) rotate(-45)"/><rect x="157.72" y="105.84" width="3" height="4.75" transform="translate(-29.89 144.28) rotate(-45)"/><rect x="151.37" y="106.72" width="4.75" height="3" transform="translate(-31.49 140.41) rotate(-45)"/><rect x="156.84" y="101.24" width="4.75" height="3" transform="translate(-26.02 142.67) rotate(-45)"/><rect x="154.98" y="103.98" width="3" height="3" transform="translate(-28.75 141.54) rotate(-45)"/><rect x="256.72" y="105.84" width="3" height="4.75" transform="translate(-0.89 214.28) rotate(-45)"/><rect x="251.24" y="100.37" width="3" height="4.75" transform="translate(1.38 208.8) rotate(-45)"/><rect x="255.84" y="101.24" width="4.75" height="3" transform="translate(2.98 212.68) rotate(-45)"/><rect x="250.37" y="106.72" width="4.75" height="3" transform="translate(-2.5 210.4) rotate(-45)"/><rect x="253.98" y="103.98" width="3" height="3" transform="translate(0.25 211.55) rotate(-45)"/><rect x="355.72" y="105.84" width="3" height="4.75" transform="translate(28.11 284.29) rotate(-45)"/><rect x="350.24" y="100.37" width="3" height="4.75" transform="translate(30.37 278.81) rotate(-45)"/><rect x="354.84" y="101.24" width="4.75" height="3" transform="translate(31.98 282.68) rotate(-45)"/><rect x="349.37" y="106.72" width="4.75" height="3" transform="translate(26.5 280.4) rotate(-45)"/><rect x="352.98" y="103.98" width="3" height="3" transform="translate(29.24 281.55) rotate(-45)"/><rect x="51.24" y="100.37" width="3" height="4.75" transform="translate(-57.2 67.38) rotate(-45)"/><rect x="56.72" y="105.84" width="3" height="4.75" transform="translate(-59.47 72.86) rotate(-45)"/><rect x="55.84" y="101.24" width="4.75" height="3" transform="translate(-55.6 71.26) rotate(-45)"/><rect x="50.37" y="106.72" width="4.75" height="3" transform="translate(-61.07 68.98) rotate(-45)"/><rect x="53.98" y="103.98" width="3" height="3" transform="translate(-58.34 70.12) rotate(-45)"/><rect x="152.24" y="0.37" width="3" height="4.75" transform="translate(43.09 109.51) rotate(-45)"/><rect x="157.72" y="5.84" width="3" height="4.75" transform="translate(40.82 114.99) rotate(-45)"/><rect x="156.84" y="1.24" width="4.75" height="3" transform="translate(44.7 113.38) rotate(-45)"/><rect x="151.37" y="6.72" width="4.75" height="3" transform="translate(39.22 111.11) rotate(-45)"/><rect x="154.98" y="3.98" width="3" height="3" transform="translate(41.96 112.25) rotate(-45)"/><rect x="251.24" y="0.37" width="3" height="4.75" transform="translate(72.09 179.52) rotate(-45)"/><rect x="256.72" y="5.84" width="3" height="4.75" transform="translate(69.82 184.99) rotate(-45)"/><rect x="250.37" y="6.72" width="4.75" height="3" transform="translate(68.21 181.11) rotate(-45)"/><rect x="255.84" y="1.24" width="4.75" height="3" transform="translate(73.69 183.39) rotate(-45)"/><rect x="253.98" y="3.98" width="3" height="3" transform="translate(70.96 182.26) rotate(-45)"/><rect x="350.24" y="0.37" width="3" height="4.75" transform="translate(101.09 249.52) rotate(-45)"/><rect x="355.72" y="5.84" width="3" height="4.75" transform="translate(98.82 255) rotate(-45)"/><rect x="349.37" y="6.72" width="4.75" height="3" transform="translate(97.21 251.12) rotate(-45)"/><rect x="354.84" y="1.24" width="4.75" height="3" transform="translate(102.69 253.39) rotate(-45)"/><rect x="352.98" y="3.98" width="3" height="3" transform="translate(99.96 252.26) rotate(-45)"/><rect x="1.24" y="50.37" width="3" height="4.75" transform="translate(-36.49 17.38) rotate(-45)"/><rect x="6.72" y="55.84" width="3" height="4.75" transform="translate(-38.76 22.86) rotate(-45)"/><rect x="0.37" y="56.72" width="4.75" height="3" transform="translate(-40.36 18.99) rotate(-45)"/><rect x="5.84" y="51.24" width="4.75" height="3" transform="translate(-34.89 21.26) rotate(-45)"/><rect x="3.98" y="53.98" width="3" height="3" transform="translate(-37.62 20.12) rotate(-45)"/><rect x="101.24" y="50.37" width="3" height="4.75" transform="translate(-7.2 88.09) rotate(-45)"/><rect x="106.72" y="55.84" width="3" height="4.75" transform="translate(-9.47 93.57) rotate(-45)"/><rect x="105.84" y="51.24" width="4.75" height="3" transform="translate(-5.6 91.97) rotate(-45)"/><rect x="100.37" y="56.72" width="4.75" height="3" transform="translate(-11.07 89.69) rotate(-45)"/><rect x="103.98" y="53.98" width="3" height="3" transform="translate(-8.33 90.84) rotate(-45)"/><rect x="206.72" y="55.84" width="3" height="4.75" transform="translate(19.82 164.28) rotate(-45)"/><rect x="201.24" y="50.37" width="3" height="4.75" transform="translate(22.09 158.8) rotate(-45)"/><rect x="200.37" y="56.72" width="4.75" height="3" transform="translate(18.21 160.4) rotate(-45)"/><rect x="205.84" y="51.24" width="4.75" height="3" transform="translate(23.69 162.68) rotate(-45)"/><rect x="203.98" y="53.98" width="3" height="3" transform="translate(20.96 161.55) rotate(-45)"/><rect x="301.24" y="50.37" width="3" height="4.75" transform="translate(51.38 229.52) rotate(-45)"/><rect x="306.72" y="55.84" width="3" height="4.75" transform="translate(49.11 234.99) rotate(-45)"/><rect x="300.37" y="56.72" width="4.75" height="3" transform="translate(47.5 231.11) rotate(-45)"/><rect x="305.84" y="51.24" width="4.75" height="3" transform="translate(52.98 233.39) rotate(-45)"/><rect x="303.98" y="53.98" width="3" height="3" transform="translate(50.25 232.26) rotate(-45)"/><rect x="406.72" y="55.84" width="3" height="4.75" transform="translate(78.4 305.7) rotate(-45)"/><rect x="401.24" y="50.37" width="3" height="4.75" transform="translate(80.67 300.23) rotate(-45)"/><rect x="400.37" y="56.72" width="4.75" height="3" transform="translate(76.79 301.82) rotate(-45)"/><rect x="405.84" y="51.24" width="4.75" height="3" transform="translate(82.27 304.1) rotate(-45)"/><rect x="403.98" y="53.98" width="3" height="3" transform="translate(79.54 302.97) rotate(-45)"/><rect x="1.24" y="150.37" width="3" height="4.75" transform="translate(-107.2 46.67) rotate(-45)"/><rect x="6.72" y="155.84" width="3" height="4.75" transform="translate(-109.47 52.15) rotate(-45)"/><rect x="0.37" y="156.72" width="4.75" height="3" transform="translate(-111.07 48.27) rotate(-45)"/><rect x="5.84" y="151.24" width="4.75" height="3" transform="translate(-105.6 50.55) rotate(-45)"/><rect x="3.98" y="153.98" width="3" height="3" transform="translate(-108.34 49.41) rotate(-45)"/><rect x="101.24" y="150.37" width="3" height="4.75" transform="translate(-77.91 117.38) rotate(-45)"/><rect x="106.72" y="155.84" width="3" height="4.75" transform="translate(-80.18 122.86) rotate(-45)"/><rect x="100.37" y="156.72" width="4.75" height="3" transform="translate(-81.78 118.98) rotate(-45)"/><rect x="105.84" y="151.24" width="4.75" height="3" transform="translate(-76.31 121.26) rotate(-45)"/><rect x="103.98" y="153.98" width="3" height="3" transform="translate(-79.05 120.13) rotate(-45)"/><rect x="206.72" y="155.84" width="3" height="4.75" transform="translate(-50.89 193.57) rotate(-45)"/><rect x="201.24" y="150.37" width="3" height="4.75" transform="translate(-48.62 188.09) rotate(-45)"/><rect x="200.37" y="156.72" width="4.75" height="3" transform="translate(-52.5 189.69) rotate(-45)"/><rect x="205.84" y="151.24" width="4.75" height="3" transform="translate(-47.02 191.97) rotate(-45)"/><rect x="203.98" y="153.98" width="3" height="3" transform="translate(-49.76 190.84) rotate(-45)"/><rect x="306.72" y="155.84" width="3" height="4.75" transform="translate(-21.6 264.28) rotate(-45)"/><rect x="301.24" y="150.37" width="3" height="4.75" transform="translate(-19.33 258.8) rotate(-45)"/><rect x="305.84" y="151.24" width="4.75" height="3" transform="translate(-17.73 262.68) rotate(-45)"/><rect x="300.37" y="156.72" width="4.75" height="3" transform="translate(-23.21 260.4) rotate(-45)"/><rect x="303.98" y="153.98" width="3" height="3" transform="translate(-20.46 261.55) rotate(-45)"/><rect x="406.72" y="155.84" width="3" height="4.75" transform="translate(7.69 334.99) rotate(-45)"/><rect x="401.24" y="150.37" width="3" height="4.75" transform="translate(9.96 329.52) rotate(-45)"/><rect x="400.37" y="156.72" width="4.75" height="3" transform="translate(6.08 331.11) rotate(-45)"/><rect x="405.84" y="151.24" width="4.75" height="3" transform="translate(11.56 333.39) rotate(-45)"/><rect x="403.98" y="153.98" width="3" height="3" transform="translate(8.83 332.26) rotate(-45)"/><rect x="1.24" y="250.37" width="3" height="4.75" transform="translate(-177.91 75.96) rotate(-45)"/><rect x="6.72" y="255.84" width="3" height="4.75" transform="translate(-180.18 81.44) rotate(-45)"/><rect x="5.84" y="251.24" width="4.75" height="3" transform="translate(-176.31 79.83) rotate(-45)"/><rect x="0.37" y="256.72" width="4.75" height="3" transform="translate(-181.78 77.56) rotate(-45)"/><rect x="3.98" y="253.98" width="3" height="3" transform="translate(-179.05 78.7) rotate(-45)"/><rect x="101.24" y="250.37" width="3" height="4.75" transform="translate(-148.62 146.67) rotate(-45)"/><rect x="106.72" y="255.84" width="3" height="4.75" transform="translate(-150.89 152.15) rotate(-45)"/><rect x="105.84" y="251.24" width="4.75" height="3" transform="translate(-147.02 150.55) rotate(-45)"/><rect x="100.37" y="256.72" width="4.75" height="3" transform="translate(-152.49 148.27) rotate(-45)"/><rect x="103.98" y="253.98" width="3" height="3" transform="translate(-149.76 149.42) rotate(-45)"/><rect x="201.24" y="250.37" width="3" height="4.75" transform="translate(-119.33 217.38) rotate(-45)"/><rect x="206.72" y="255.84" width="3" height="4.75" transform="translate(-121.6 222.86) rotate(-45)"/><rect x="200.37" y="256.72" width="4.75" height="3" transform="translate(-123.2 218.98) rotate(-45)"/><rect x="205.84" y="251.24" width="4.75" height="3" transform="translate(-117.73 221.26) rotate(-45)"/><rect x="203.98" y="253.98" width="3" height="3" transform="translate(-120.47 220.13) rotate(-45)"/><rect x="301.24" y="250.37" width="3" height="4.75" transform="translate(-90.04 288.09) rotate(-45)"/><rect x="306.72" y="255.84" width="3" height="4.75" transform="translate(-92.31 293.57) rotate(-45)"/><rect x="305.84" y="251.24" width="4.75" height="3" transform="translate(-88.44 291.97) rotate(-45)"/><rect x="300.37" y="256.72" width="4.75" height="3" transform="translate(-93.92 289.69) rotate(-45)"/><rect x="303.98" y="253.98" width="3" height="3" transform="translate(-91.18 290.84) rotate(-45)"/><rect x="401.24" y="250.37" width="3" height="4.75" transform="translate(-60.75 358.8) rotate(-45)"/><rect x="406.72" y="255.84" width="3" height="4.75" transform="translate(-63.02 364.28) rotate(-45)"/><rect x="400.37" y="256.72" width="4.75" height="3" transform="translate(-64.63 360.39) rotate(-45)"/><rect x="405.84" y="251.24" width="4.75" height="3" transform="translate(-59.15 362.68) rotate(-45)"/><rect x="403.98" y="253.98" width="3" height="3" transform="translate(-61.89 361.55) rotate(-45)"/><rect x="6.72" y="355.84" width="3" height="4.75" transform="translate(-250.89 110.73) rotate(-45)"/><rect x="1.24" y="350.37" width="3" height="4.75" transform="translate(-248.62 105.25) rotate(-45)"/><rect x="0.37" y="356.72" width="4.75" height="3" transform="translate(-252.49 106.85) rotate(-45)"/><rect x="5.84" y="351.24" width="4.75" height="3" transform="translate(-247.02 109.12) rotate(-45)"/><rect x="3.98" y="353.98" width="3" height="3" transform="translate(-249.76 108) rotate(-45)"/><rect x="106.72" y="355.84" width="3" height="4.75" transform="translate(-221.6 181.44) rotate(-45)"/><rect x="101.24" y="350.37" width="3" height="4.75" transform="translate(-219.33 175.96) rotate(-45)"/><rect x="100.37" y="356.72" width="4.75" height="3" transform="translate(-223.2 177.56) rotate(-45)"/><rect x="105.84" y="351.24" width="4.75" height="3" transform="translate(-217.73 179.83) rotate(-45)"/><rect x="103.98" y="353.98" width="3" height="3" transform="translate(-220.47 178.71) rotate(-45)"/><rect x="206.72" y="355.84" width="3" height="4.75" transform="translate(-192.31 252.15) rotate(-45)"/><rect x="201.24" y="350.37" width="3" height="4.75" transform="translate(-190.04 246.67) rotate(-45)"/><rect x="205.84" y="351.24" width="4.75" height="3" transform="translate(-188.44 250.55) rotate(-45)"/><rect x="200.37" y="356.72" width="4.75" height="3" transform="translate(-193.91 248.26) rotate(-45)"/><rect x="203.98" y="353.98" width="3" height="3" transform="translate(-191.18 249.42) rotate(-45)"/><rect x="301.24" y="350.37" width="3" height="4.75" transform="translate(-160.75 317.38) rotate(-45)"/><rect x="306.72" y="355.84" width="3" height="4.75" transform="translate(-163.02 322.86) rotate(-45)"/><rect x="300.37" y="356.72" width="4.75" height="3" transform="translate(-164.63 318.97) rotate(-45)"/><rect x="305.84" y="351.24" width="4.75" height="3" transform="translate(-159.15 321.26) rotate(-45)"/><rect x="303.98" y="353.98" width="3" height="3" transform="translate(-161.89 320.13) rotate(-45)"/><rect x="406.72" y="355.84" width="3" height="4.75" transform="translate(-133.73 393.57) rotate(-45)"/><rect x="401.24" y="350.37" width="3" height="4.75" transform="translate(-131.46 388.09) rotate(-45)"/><rect x="405.84" y="351.24" width="4.75" height="3" transform="translate(-129.86 391.97) rotate(-45)"/><rect x="400.37" y="356.72" width="4.75" height="3" transform="translate(-135.34 389.68) rotate(-45)"/><rect x="403.98" y="353.98" width="3" height="3" transform="translate(-132.6 390.85) rotate(-45)"/><rect x="51.24" y="0.37" width="3" height="4.75" transform="translate(13.51 38.09) rotate(-45)"/><rect x="56.72" y="5.84" width="3" height="4.75" transform="translate(11.24 43.57) rotate(-45)"/><rect x="55.84" y="1.24" width="4.75" height="3" transform="translate(15.11 41.97) rotate(-45)"/><rect x="50.37" y="6.72" width="4.75" height="3" transform="translate(9.64 39.7) rotate(-45)"/><rect x="53.98" y="3.98" width="3" height="3" transform="translate(12.38 40.83) rotate(-45)"/><rect x="152.24" y="200.37" width="3" height="4.75" transform="translate(-98.33 168.09) rotate(-45)"/><rect x="157.72" y="205.84" width="3" height="4.75" transform="translate(-100.6 173.57) rotate(-45)"/><rect x="151.37" y="206.72" width="4.75" height="3" transform="translate(-102.2 169.69) rotate(-45)"/><rect x="156.84" y="201.24" width="4.75" height="3" transform="translate(-96.72 171.95) rotate(-45)"/><rect x="154.98" y="203.98" width="3" height="3" transform="translate(-99.46 170.83) rotate(-45)"/><rect x="256.72" y="205.84" width="3" height="4.75" transform="translate(-71.6 243.57) rotate(-45)"/><rect x="251.24" y="200.37" width="3" height="4.75" transform="translate(-69.33 238.09) rotate(-45)"/><rect x="250.37" y="206.72" width="4.75" height="3" transform="translate(-73.21 239.69) rotate(-45)"/><rect x="255.84" y="201.24" width="4.75" height="3" transform="translate(-67.73 241.97) rotate(-45)"/><rect x="253.98" y="203.98" width="3" height="3" transform="translate(-70.47 240.84) rotate(-45)"/><rect x="350.24" y="200.37" width="3" height="4.75" transform="translate(-40.34 308.1) rotate(-45)"/><rect x="355.72" y="205.84" width="3" height="4.75" transform="translate(-42.6 313.57) rotate(-45)"/><rect x="354.84" y="201.24" width="4.75" height="3" transform="translate(-38.73 311.97) rotate(-45)"/><rect x="349.37" y="206.72" width="4.75" height="3" transform="translate(-44.21 309.69) rotate(-45)"/><rect x="352.98" y="203.98" width="3" height="3" transform="translate(-41.47 310.85) rotate(-45)"/><rect x="51.24" y="200.37" width="3" height="4.75" transform="translate(-127.91 96.67) rotate(-45)"/><rect x="56.72" y="205.84" width="3" height="4.75" transform="translate(-130.18 102.15) rotate(-45)"/><rect x="50.37" y="206.72" width="4.75" height="3" transform="translate(-131.78 98.27) rotate(-45)"/><rect x="55.84" y="201.24" width="4.75" height="3" transform="translate(-126.31 100.55) rotate(-45)"/><rect x="53.98" y="203.98" width="3" height="3" transform="translate(-129.05 99.42) rotate(-45)"/><rect x="152.24" y="300.37" width="3" height="4.75" transform="translate(-169.04 197.38) rotate(-45)"/><rect x="157.72" y="305.84" width="3" height="4.75" transform="translate(-171.31 202.86) rotate(-45)"/><rect x="156.84" y="301.24" width="4.75" height="3" transform="translate(-167.43 201.24) rotate(-45)"/><rect x="151.37" y="306.72" width="4.75" height="3" transform="translate(-172.91 198.98) rotate(-45)"/><rect x="154.98" y="303.98" width="3" height="3" transform="translate(-170.17 200.12) rotate(-45)"/><rect x="256.72" y="305.84" width="3" height="4.75" transform="translate(-142.31 272.86) rotate(-45)"/><rect x="251.24" y="300.37" width="3" height="4.75" transform="translate(-140.04 267.38) rotate(-45)"/><rect x="250.37" y="306.72" width="4.75" height="3" transform="translate(-143.91 268.98) rotate(-45)"/><rect x="255.84" y="301.24" width="4.75" height="3" transform="translate(-138.44 271.26) rotate(-45)"/><rect x="253.98" y="303.98" width="3" height="3" transform="translate(-141.18 270.13) rotate(-45)"/><rect x="355.72" y="305.84" width="3" height="4.75" transform="translate(-113.32 342.86) rotate(-45)"/><rect x="350.24" y="300.37" width="3" height="4.75" transform="translate(-111.05 337.39) rotate(-45)"/><rect x="349.37" y="306.72" width="4.75" height="3" transform="translate(-114.92 338.98) rotate(-45)"/><rect x="354.84" y="301.24" width="4.75" height="3" transform="translate(-109.44 341.26) rotate(-45)"/><rect x="352.98" y="303.98" width="3" height="3" transform="translate(-112.18 340.14) rotate(-45)"/><rect x="56.72" y="305.84" width="3" height="4.75" transform="translate(-200.89 131.44) rotate(-45)"/><rect x="51.24" y="300.37" width="3" height="4.75" transform="translate(-198.62 125.96) rotate(-45)"/><rect x="55.84" y="301.24" width="4.75" height="3" transform="translate(-197.02 129.83) rotate(-45)"/><rect x="50.37" y="306.72" width="4.75" height="3" transform="translate(-202.49 127.56) rotate(-45)"/><rect x="53.98" y="303.98" width="3" height="3" transform="translate(-199.76 128.71) rotate(-45)"/><rect x="157.72" y="405.84" width="3" height="4.75" transform="translate(-242.02 232.15) rotate(-45)"/><rect x="152.24" y="400.37" width="3" height="4.75" transform="translate(-239.75 226.67) rotate(-45)"/><rect x="151.37" y="406.72" width="4.75" height="3" transform="translate(-243.62 228.27) rotate(-45)"/><rect x="156.84" y="401.24" width="4.75" height="3" transform="translate(-238.14 230.52) rotate(-45)"/><rect x="154.98" y="403.98" width="3" height="3" transform="translate(-240.88 229.41) rotate(-45)"/><rect x="256.72" y="405.84" width="3" height="4.75" transform="translate(-213.02 302.15) rotate(-45)"/><rect x="251.24" y="400.37" width="3" height="4.75" transform="translate(-210.75 296.67) rotate(-45)"/><rect x="250.37" y="406.72" width="4.75" height="3" transform="translate(-214.62 298.26) rotate(-45)"/><rect x="255.84" y="401.24" width="4.75" height="3" transform="translate(-209.15 300.55) rotate(-45)"/><rect x="253.98" y="403.98" width="3" height="3" transform="translate(-211.89 299.42) rotate(-45)"/><rect x="350.24" y="400.37" width="3" height="4.75" transform="translate(-181.76 366.68) rotate(-45)"/><rect x="355.72" y="405.84" width="3" height="4.75" transform="translate(-184.03 372.15) rotate(-45)"/><rect x="349.37" y="406.72" width="4.75" height="3" transform="translate(-185.63 368.26) rotate(-45)"/><rect x="354.84" y="401.24" width="4.75" height="3" transform="translate(-180.15 370.55) rotate(-45)"/><rect x="352.98" y="403.98" width="3" height="3" transform="translate(-182.89 369.43) rotate(-45)"/><rect x="51.24" y="400.37" width="3" height="4.75" transform="translate(-269.33 155.25) rotate(-45)"/><rect x="56.72" y="405.84" width="3" height="4.75" transform="translate(-271.6 160.73) rotate(-45)"/><rect x="50.37" y="406.72" width="4.75" height="3" transform="translate(-273.2 156.85) rotate(-45)"/><rect x="55.84" y="401.24" width="4.75" height="3" transform="translate(-267.73 159.12) rotate(-45)"/><rect x="53.98" y="403.98" width="3" height="3" transform="translate(-270.47 158) rotate(-45)"/></svg>                            </span>
+                        </div>
+
+                    </div>
+                    <!-- /Highlight Two Image Section-->
+
+                    <!-- Highlight Two Text Section-->
+                    <div class="col-12 col-md-6 col-xl-5 offset-xl-1 position-relative" data-aos="fade-in">
+                        <div class="text-start text-lg-end">
+                            <p class="mb-0 small fw-bolder tracking-wider text-uppercase text-orange">Advanced Analysis</p>
+                            <h4 class="fs-1 fw-bold mb-4 mt-3" data-i18n="view.2.title">익스터널-인터널<br>연계 데이터 시각화</h4>
+                            <p class="text-muted" data-i18n="view.2.desc">
+                                트랜사이트는 지갑 주소뿐 아니라 스마트컨트랙트와 토큰 흐름까지 연결하여 
+                                외부와 내부 데이터를 하나의 맵으로 시각화합니다. 
+                                복잡한 네트워크 관계도 직관적으로 파악하고 심층 분석할 수 있습니다.
+                            </p>
+                            <a href="#" class="btn btn-link px-0 me-3 fw-medium text-orange text-decoration-none mt-4"
+                                role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer" data-i18n="view.2.btn">데모 요청 &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- /Highlight Two Text Section-->
+
+                </div>
+            </div>
+            <!-- /Hightlight Two-->
+
+        </div>
+        <!-- /Product Highlights-->
+
+        <!-- Customer Reviews-->
+        <div class="pb-10">
+            <div class="container">
+                <p class="mb-3 small fw-bolder tracking-wider text-uppercase text-primary text-center">Our Feedback</p>
+                <h4 class="fs-1 fw-bold mb-6 text-center col-12 col-sm-6 col-md-5 col-lg-6 col-xl-4 mx-auto" data-i18n="fb.title">트랜사이트, 어떤가요?</h4>
+                <div class="mt-3 d-flex justify-content-center flex-column flex-md-row">
+                    <a href="#" class="btn btn-primary mb-2 mb-md-0" role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer">Schedule a Demo</a>
+                    <a href="#" class="btn btn-link text-decoration-none text-muted ms-md-2 bg-light-hover" role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer">Get started</a>
+                </div>
+            </div>
+            <div class="mt-5">
+                <section class="marquee marquee-hover-pause">
+                    <div class="marquee-body">
+                        <div class="marquee-section animation-marquee-200 py-3">
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.1.quote">
+                                "TranSight의 트랜잭션 맵과 위험평가 기능은 우리가 기존에 쓰던 툴보다 훨씬 직관적이고 빠릅니다.
+                                특히 고위험 주소를 사전에 탐지할 수 있어 AML 대응이 크게 강화되었습니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small-2.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.1.author">OO뱅크 AML 담당자</span>
+                            </div>
+                            </div>
+
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.2.quote">
+                                "국내 규제에 맞춘 RA 모델이 내장돼 있어서 내부 보고서 작성이 훨씬 수월해졌습니다.
+                                실시간 API 조회는 대량 거래 모니터링에 최적화되어 있습니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small-3.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.2.author">OO페이 AML 담당자</span>
+                            </div>
+                            </div>
+
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.3.quote">
+                                "수사 현장에서 수십, 수백 개 지갑을 동시에 추적할 때 TranSight만큼 명확하게 흐름을 잡아주는 솔루션은 없었습니다.
+                                사건 보고용 리포트도 자동으로 PDF로 뽑히는 점이 특히 유용했습니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small-4.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.3.author">최OO 수사관</span>
+                            </div>
+                            </div>
+
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.4.quote">
+                                "스마트컨트랙트와 토큰 거래까지 연계해 보여주는 시각화 덕분에,
+                                단순 지갑 추적을 넘어서 복잡한 디파이 패턴도 파악할 수 있게 됐습니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small-5.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.4.author">김OO 수사관</span>
+                            </div>
+                            </div>
+
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.5.quote">
+                                "국제 기준(FATF)을 충족하면서도 국내 특화 데이터가 잘 반영되어 있어서,
+                                거래소 내부 FDS 모니터링과 함께 쓰기에 최적입니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small-6.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.5.author">OO거래소 AML 담당자</span>
+                            </div>
+                            </div>
+
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.6.quote">
+                                "다건 조회 API로 수백 건의 주소를 한 번에 위험 스코어링 할 수 있어서
+                                운영팀의 처리 속도가 월등히 빨라졌습니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small-7.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.6.author">OO거래소 FDS 담당자</span>
+                            </div>
+                            </div>
+
+                            <div class="rounded shadow-sm border f-w-76 d-flex flex-wrap flex-column px-5 pb-5 pt-7 mx-4 text-wrap position-relative h-100">
+                            <i class="ri-double-quotes-l position-absolute top-n1 start-2 ri-2x opacity-10"></i>
+                            <p class="mb-2 fw-medium fs-6" data-i18n="fb.7.quote">
+                                "트랜사이트는 단순한 AML 툴이 아니라, 기획 단계에서도 활용할 수 있는 강력한 분석 플랫폼입니다.
+                                외부 데이터와 내부 시스템을 연계할 수 있는 확장성이 특히 인상적입니다."
+                            </p>
+                            <div class="d-flex align-items-center mt-2">
+                                <picture>
+                                <img class="f-w-10 rounded-circle" src="./assets/images/profile-small.jpeg" alt="">
+                                </picture>
+                                <span class="d-block text-muted fs-7 ms-3" data-i18n="fb.7.author">OO플랫폼 기획자</span>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <!-- /Customer Reviews-->
+
+        <!-- Latest Blog Posts-->
+        <div class="bg-primary py-10">
+            <h4 class="fs-1 fw-bold mb-6 text-white text-center" data-i18n="sb.title">트랜사이트 x 세이퍼블록</h4>
+            <p class="text-white opacity-90 text-center" data-i18n="sb.subtitle">세이퍼블록은 트랜사이트와 연계된 서비스로, 가상자산 범죄 신고/조회 및 AI 인사이트를 제공합니다.</p>
+            <br>
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Blog Post #53 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex h-100 bg-white rounded card overflow-hidden shadow-lg position-relative hover-lift">
+                        <picture>
+                        <img class="img-fluid" src="./assets/images/sb30.jpg" alt="Saferblock Insight #30">
+                        </picture>
+                        <div class="card-body p-4 p-lg-5">
+                        <!-- 여기 제목만 실제 글 제목으로 교체하세요 -->
+                        <p class="card-title fw-medium mb-4">
+                            라자루스의 돈세탁 과정 – Huione을 통한 현금화의 실체
+                        </p>
+                        <a href="https://saferblock.io/insight/safer-view/30" target="_blank" rel="noopener" class="fw-medium fs-7 text-decoration-none link-cover">
+                            3 mins to read &rarr;
+                        </a>
+                        </div>
+                    </div>
+                    </div>
+
+                    <!-- Blog Post #52 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex h-100 bg-white rounded card overflow-hidden shadow-lg position-relative hover-lift">
+                        <picture>
+                        <img class="img-fluid" src="./assets/images/sb33.png" alt="Saferblock Insight #33">
+                        </picture>
+                        <div class="card-body p-4 p-lg-5">
+                        <p class="card-title fw-medium mb-4">
+                            토큰 승인과 Revoke : 해킹 방지를 위한 첫걸음
+                        </p>
+                        <a href="https://saferblock.io/insight/safer-view/33" target="_blank" rel="noopener" class="fw-medium fs-7 text-decoration-none link-cover">
+                            3 mins to read &rarr;
+                        </a>
+                        </div>
+                    </div>
+                    </div>
+
+                    <!-- Blog Post #51 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex h-100 bg-white rounded card overflow-hidden shadow-lg position-relative hover-lift">
+                        <picture>
+                        <img class="img-fluid" src="./assets/images/sb34.png" alt="Saferblock Insight #34">
+                        </picture>
+                        <div class="card-body p-4 p-lg-5">
+                        <p class="card-title fw-medium mb-4">
+                            Web3 지갑 해킹 사례 : 해킹 과정과 원리
+                        </p>
+                        <a href="https://saferblock.io/insight/safer-view/34" target="_blank" rel="noopener" class="fw-medium fs-7 text-decoration-none link-cover">
+                            3 mins to read &rarr;
+                        </a>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                <a href="#" class="btn btn-white mx-auto mt-7 d-table fw-medium w-100 w-md-auto">Visit SaferBlock &rarr;</a>
+            </div>
+        </div>
+        <!-- / Latest Blog Posts-->
+
+        <!-- Product Features summary-->
+        <div class="py-10">
+        <div class="container" id="Mainservice">
+            <h4 class="fs-1 fw-bold mb-3 text-center" data-i18n="services.heading">Main Services</h4>
+
+            <div class="col-12 mx-auto col-sm-10 col-md-8 col-lg-6 text-center">
+            <!-- Stats-->
+            <div class="my-5 d-none d-md-flex align-items-start justify-content-between">
+                <div>
+                <span class="display-3 fw-bold text-primary d-block">30+</span>
+                <span class="d-block fs-9 fw-bolder tracking-wide text-uppercase text-muted" data-i18n="services.stats.networks">Networks</span>
+                </div>
+                <div>
+                <span class="display-3 fw-bold text-primary d-block">100M+</span>
+                <span class="d-block fs-9 fw-bolder tracking-wide text-uppercase text-muted" data-i18n="services.stats.labeling">Labeling Data</span>
+                </div>
+                <div>
+                <span class="display-3 fw-bold text-primary d-block">812T</span>
+                <span class="d-block fs-9 fw-bolder tracking-wide text-uppercase text-muted" data-i18n="services.stats.krwVerified">KRW TX Verified</span>
+                </div>
+            </div>
+            <!-- / Stats-->
+            </div>
+
+            <div class="row g-4 mt-4">
+            <!-- Feature 1: TranSight Web -->
+            <div class="col-md-6 col-lg-4 d-flex">
+                <div class="card h-100 w-100 border rounded-3 shadow-sm">
+                <div class="card-body p-4 d-flex flex-column">
+                    <span class="f-w-8 d-block text-primary">
+                    <!-- icon svg ... -->
+                    <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline opacity=".4" points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                    </span>
+
+                    <p class="fw-medium mb-1 mt-3 fs-5" data-i18n="services.web.title">TranSight Web</p>
+                    <span class="text-muted fs-7" data-i18n="services.web.desc">
+                    수사관, 분석관, 컴플라이언스 담당자가 직접 추적·분석하고,
+                    타 얼라이언스에 계정 동결 및 협조를 요청하는 데에 필요한
+                    Tool &amp; Protocol.
+                    </span>
+                    <br>
+                    <ul class="mt-2 mb-0">
+                    <li data-i18n="services.web.b1">웹 콘솔</li>
+                    <li data-i18n="services.web.b2">자동 생성 PDF 리포트</li>
+                    <li data-i18n="services.web.b3">8+ 핵심 네트워크 지원</li>
+                    <li data-i18n="services.web.b4">0.1s 이내의 맵 확장 속도</li>
+                    </ul>
+
+                    <div class="mt-auto pt-3">
+                    <a href="#contact" class="btn btn-outline-primary btn-pill w-100" data-bs-toggle="offcanvas"
+                        data-bs-target="#demoDrawer" data-i18n="services.web.cta">데모 신청</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Feature 2: TranSight API -->
+            <div class="col-md-6 col-lg-4 d-flex">
+                <div class="card h-100 w-100 border rounded-3 shadow-sm">
+                <div class="card-body p-4 d-flex flex-column">
+                    <span class="f-w-8 d-block text-primary">
+                    <!-- icon svg ... -->
+                    <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                        <rect opacity=".3" x="9" y="9" width="6" height="6"></rect>
+                        <line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line>
+                        <line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line>
+                        <line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line>
+                        <line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line>
+                    </svg>
+                    </span>
+
+                    <p class="fw-medium mb-1 mt-3 fs-5" data-i18n="services.api.title">TranSight API</p>
+                    <span class="text-muted fs-7" data-i18n="services.api.desc">
+                    VASP와 스테이블코인 재단이 모든 블록체인 트랜잭션의 위험성을 점검하고
+                    규제 요건에 맞게 대응할 수 있도록 지원하는 실시간 모니터링 서비스.
+                    </span>
+                    <br>
+                    <ul class="mt-2 mb-0">
+                    <li data-i18n="services.api.b1">실시간 KYT/KYW 모니터링</li>
+                    <li data-i18n="services.api.b2">다건 조회 가능 (최대 300건/요청)</li>
+                    <li data-i18n="services.api.b3">Webhook/SIEM 연동</li>
+                    <li data-i18n="services.api.b4">30+ 네트워크 지원</li>
+                    </ul>
+
+                    <div class="mt-auto pt-3">
+                    <a href="#contact" class="btn btn-primary btn-pill w-100" data-bs-toggle="offcanvas"
+                        data-bs-target="#demoDrawer" data-i18n="services.api.cta">도입 상담</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Feature 3: Professional Analysis -->
+            <div class="col-md-6 col-lg-4 d-flex">
+                <div class="card h-100 w-100 border rounded-3 shadow-sm">
+                <div class="card-body p-4 d-flex flex-column">
+                    <span class="f-w-8 d-block text-primary">
+                    <!-- icon svg ... -->
+                    <svg class="w-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle>
+                        <path opacity=".4" d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                        <line opacity=".4" x1="6" y1="9" x2="6" y2="21"></line>
+                    </svg>
+                    </span>
+
+                    <p class="fw-medium mb-1 mt-3 fs-5" data-i18n="services.analysis.title">Professional Analysis</p>
+                    <span class="text-muted fs-7" data-i18n="services.analysis.desc">
+                    블록체인 전문 분석관이 직접 케이스를 심층 분석하고
+                    증빙과 함께 리포트를 작성해 제공하는 맞춤형 서포트.
+                    </span>
+                    <br><br>
+                    <ul class="mt-2 mb-0">
+                    <li data-i18n="services.analysis.b1">최고 수준의 전문 기술 인력</li>
+                    <li data-i18n="services.analysis.b2">심층 분석 리포트 제공</li>
+                    <li data-i18n="services.analysis.b3">후속 수사 및 분석을 위한 가이드라인</li>
+                    <li data-i18n="services.analysis.b4">대량 데이터 패턴 분석</li>
+                    </ul>
+
+                    <div class="mt-auto pt-3">
+                    <a href="#contact" class="btn btn-outline-primary btn-pill w-100" data-bs-toggle="offcanvas"
+                        data-bs-target="#demoDrawer" data-i18n="services.analysis.cta">분석 요청</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+            <a href="#" class="btn btn-primary d-table mx-auto mt-5 w-100 w-md-auto mt-lg-8 mb-3" role="button" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer">Start your trial</a>
+            <ul
+                class="list-unstyled d-none d-md-flex align-items-center justify-content-center small text-muted mt-3 pt-1 fw-medium fs-9">
+                <li class="me-4 d-flex align-items-center"><i
+                        class="ri-checkbox-circle-fill text-primary ri-lg me-1"></i> Investigation</li>
+                <li class="me-4 d-flex align-items-center"><i
+                        class="ri-checkbox-circle-fill text-primary ri-lg me-1"></i> AML Compliance</li>
+                <li class="me-4 d-flex align-items-center"><i
+                        class="ri-checkbox-circle-fill text-primary ri-lg me-1"></i> 30 day free trial</li>
+            </ul>
+        </div>
+        </div>
+        <!-- Product Features summary-->
+        <div class="py-4">
+            <div class="container">
+                <h4 class="fs-1 fw-bold mb-3 text-center">Builders</h4>
+                <div class="position-relative mt-1">
+                <picture class="d-table mx-auto position-relative z-index-20" style="max-width:100%;">
+                    <img class="img-fluid d-table mx-auto" src="./assets/images/team-photo.png"
+                        alt="HTML Bootstrap Template by Pixel Rocket">
+                </picture>
+                </div>
+            </div>
+        </div>
+        <!-- /Page Content -->
+    </main>
+    <!-- / Main Section-->
+
+    <!-- Footer -->
+    <!-- Footer-->
+    <footer class="bg-dark pt-10 pb-8  ">
+    
+        <div class="container">
+            <!-- Free trial -->
+            <div class="border-bottom border-white-10 pb-7">
+                <div class="col-12 col-md-8 col-lg-6 d-flex mx-auto flex-column align-items-center justify-content-center">
+                    <h2 class="fs-1 fw-bolder text-white text-center">We Shape the Future of Virtual Asset Compliance.</h2>
+                    <a href="#" class="btn btn-primary mt-3 w-100 w-md-auto" role="button">Visit Bonanza Factory</a>
+                </div>
+            </div>
+            <!-- Free trial-->
+        </div>
+    
+        <!-- Footer Menus-->
+        <div class="container pt-7">
+            <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-center">
+                <!-- Footer Logo-->
+                <a class="d-flex align-items-center lh-1 text-white transition-opacity opacity-50-hover text-decoration-none mb-4 mb-md-0"
+                    href="#">
+                    <!-- Logo SVG Icon-->
+                    <img src="./assets/images/logos/TranSight.svg" alt="TranSight" class="h-40px">
+                </a>
+                <!-- /Footer Logo-->
+    
+    
+                <!-- Footer socials-->
+                <ul class="list-unstyled d-flex align-items-center justify-content-end">
+                    <li class="ms-5"><a href="https://x.com/saferblock" class="text-white text-decoration-none opacity-50-hover transition-opacity"><i class="ri-twitter-line ri-lg"></i></a></li>
+                </ul>
+                <!-- Footer socials-->
+            </div>
+    
+            <div class="d-flex flex-wrap justify-content-between mt-5 mt-lg-7">
+    
+                <!-- Menu-->
+                <div class="w-100 w-sm-50 w-lg-auto mb-4 mb-lg-0">
+                    <h6 class="text-uppercase fs-xs fw-bolder tracking-wider text-white opacity-50">Product</h6>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="#">TranSight<span class="badge bg-danger rounded ms-2 align-middle">hot</span></a></li>
+                        <li><a href="https://saferblock.io">SaferBlock <span class="badge bg-primary rounded ms-2 align-middle">new</span></a></li>
+                    </ul>
+                </div>
+                <!-- /Menu-->
+    
+                <!-- Menu-->
+                <div class="w-100 w-sm-50 w-lg-auto mb-4 mb-lg-0">
+                    <h6 class="text-uppercase fs-xs fw-bolder tracking-wider text-white opacity-50">Company</h6>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="https://bonanza-factory.co.kr/">Bonanza Factory</a></li>
+                        <li><a href="https://traverse.kr">Traverse</a></li>
+                        <li><a href="#Corevalue">Core Values</a></li>
+                        <li><a href="#Mainservice">Main Services</a></li>
+                    </ul>
+                </div>
+                <!-- /Menu-->
+    
+                <!-- Menu-->
+                <div class="w-100 w-sm-50 w-lg-auto mb-4 mb-lg-0">
+                    <h6 class="text-uppercase fs-xs fw-bolder tracking-wider text-white opacity-50">Navigation</h6>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="#" data-bs-toggle="offcanvas" data-bs-target="#demoDrawer">Request a demo</a></li>
+                        <li><a href="#">Contact us</a></li>    
+                    </ul>
+                </div>
+                <!-- /Menu-->
+    
+                <!-- Menu-->
+                <div class="w-100 w-sm-50 w-lg-auto mb-4 mb-lg-0">
+                    <h6 class="text-uppercase fs-xs fw-bolder tracking-wider text-white opacity-50">Legals</h6>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="https://bonanza-factory.co.kr/terms/privacy_policy.php">Privacy policy</a></li>
+                    </ul>
+                </div>
+                <!-- /Menu-->
+    
+            </div>
+        </div>
+        <!-- Footer Menus-->
+        <!-- Footer bottom-->
+        <div class="container">
+        <div class="border-top border-white-10 pt-5 mt-7">
+            <!-- 1행: 저작권 / 대표자 / 개인정보책임자 / 사업자등록 -->
+            <div class="row gy-2 align-items-center">
+            <div class="col-12 col-md">
+                <span class="small text-white opacity-75 d-block d-md-inline" data-i18n="footer.copy">
+                © 2025 Bonanza Factory | 주식회사 보난자팩토리 · All rights reserved
+                </span>
+            </div>
+            <div class="col-12 col-md-auto">
+                <ul class="list-inline small text-white opacity-75 mb-0 dot-sep">
+                <li class="list-inline-item" data-i18n="footer.ceo">대표이사: 김영석</li>
+                <li class="list-inline-item" data-i18n="footer.privacy">개인정보보호책임자: 이찬행</li>
+                <li class="list-inline-item" data-i18n="footer.bizno">사업자등록번호: 818-88-00715</li>
+                </ul>
+            </div>
+            </div>
+
+            <!-- 2행: 주소 / 인증 정보 -->
+            <div class="row gy-2 mt-2">
+            <div class="col-12 col-md">
+                <address class="small text-white opacity-75 mb-0" data-i18n="footer.addr">
+                서울특별시 영등포구 양평로 12, 정오빌딩 7층
+                </address>
+            </div>
+            <div class="col-12 col-md-auto">
+                <ul class="list-inline small text-white opacity-75 mb-0 dot-sep">
+                <li class="list-inline-item" data-i18n="footer.isms">ISMS 인증</li>
+                <li class="list-inline-item" data-i18n="footer.isms.scope">통합입출금 서비스 &amp; 블록체인 고위험거래검증 관련 서비스</li>
+                <li class="list-inline-item" data-i18n="footer.isms.valid">2024.01.18–2027.01.17</li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-auto">
+                <ul class="list-inline small text-white opacity-75 mb-0 dot-sep">
+                <li class="list-inline-item" data-i18n="footer.iso9001">ISO 9001</li>
+                <li class="list-inline-item" data-i18n="footer.iso14001">ISO 14001</li>
+                <li class="list-inline-item" data-i18n="footer.iso.desc">품질경영 국제표준</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        </div>
+        <!-- Footer bottom-->
+
+    
+    </footer>
+    <!-- / Footer-->
+    
+    <!-- Additional imports (modals, offcanvas)-->
+    <!-- Modal Imports-->
+    <!-- Video Modal Iframe-->
+    <!-- Start Video Modal-->
+    <div class="modal fade modal-video"
+        id="videoIframeModal"
+        tabindex="-1"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <!-- Modal Content-->
+                <div class="modal-body p-0">
+                    <button type="button"
+                    class="btn btn-link text-decoration-none text-white opacity-75-hover transition-all position-absolute end-0 top-0 z-index-20"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"><i class="ri-close-fill"></i></button>
+    
+                    <!-- Plyr HTML-->
+                    <div id="player" class="modal-video-player plyr__video-embed">
+                        <iframe
+                        src=""
+                        allowfullscreen
+                        allowtransparency
+                        allow="autoplay"
+                      ></iframe>
+                    </div>
+                    <!--/ Plyr HTML-->
+                </div>
+                <!-- / Modal Content-->
+            </div>
+        </div>
+    </div>
+    <!--/ Video Modal --><!-- / Additional imports-->    <!-- / Footer-->
+
+    <!-- Theme JS -->
+    <!-- Vendor JS -->
+    <script src="./assets/js/vendor.bundle.js"></script>
+    
+    <!-- Theme JS -->
+    <script src="./assets/js/theme.bundle.js"></script>
+    <!-- Lang JS -->
+    <script src="./assets/js/lang.js"></script>
+
+    <!-- Request Demo Drawer -->
+     <script src="assets/js/demo-drawer.js"></script>
+    <div class="offcanvas offcanvas-end demo-drawer" tabindex="-1" id="demoDrawer" aria-labelledby="demoDrawerLabel">
+    <div class="offcanvas-header demo-header d-flex flex-column align-items-center text-center">
+    <br>
+    <a class="navbar-brand py-2" href="./index.html">
+        <img src="./assets/images/logos/TranSight.svg" alt="TranSight" style="height:48px; width:auto;">
+    </a>
+    <div class="mt-3">
+    <span class="demo-chip" data-i18n="form.header">TranSight를 사용해보고 싶으신가요?</span>
+    <p class="mb-0 small opacity-75" data-i18n="form.headerNote">
+        We’ll email your request to <strong>contact@bonanza-factory.co.kr</strong>.
+    </p>
+    </div>
+    <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0"
+            data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body">
+    <form id="demoForm" class="needs-validation" novalidate>
+        <div class="mb-3">
+        <label class="form-label" data-i18n="form.email.label">*이메일</label>
+        <input type="email" class="form-control" name="email" placeholder="you@company.com" required data-i18n="form.email.placeholder">
+        <div class="invalid-feedback" data-i18n="form.email.invalid">유효한 이메일을 입력해주시기 바랍니다.</div>
+        </div>
+
+        <div class="mb-3">
+        <label class="form-label" data-i18n="form.purpose.label">*사용 목적 / 용도</label>
+        <textarea class="form-control" name="purpose" rows="4"
+                    placeholder="요청하고 싶은 사항을 입력해주세요. (e.g., TranSight Web / TranSight API / 심층 분석 서비스)"
+                    required data-i18n="form.purpose.placeholder"></textarea>
+        <div class="invalid-feedback" data-i18n="form.purpose.invalid">올바른 요청 사항을 입력해주시기 바랍니다.</div>
+        </div>
+
+        <div class="mb-3">
+        <label class="form-label" data-i18n="form.name.label">*성/이름</label>
+        <input type="text" class="form-control" name="name" placeholder="e.g., 홍길동" required data-i18n="form.name.placeholder">
+        <div class="invalid-feedback" data-i18n="form.name.invalid">올바른 이름을 입력해주시기 바랍니다.</div>
+        </div>
+
+        <div class="mb-3">
+        <label class="form-label" data-i18n="form.org.label">기관/기업명 (선택사항)</label>
+        <input type="text" class="form-control" name="org" placeholder="e.g., TranSight Bank" data-i18n="form.org.placeholder">
+        </div>
+
+        <div class="d-grid gap-2 d-sm-flex">
+        <button type="submit" class="btn btn-primary" data-bs-toggle="offcanvas"
+                data-bs-target="#demoDrawer" data-i18n="form.submit">트랜사이트 데모 요청하기</button>
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="offcanvas"
+                data-i18n="form.later">다음에 신청하기</button>
+        </div>
+
+        <div class="form-text mt-2" data-i18n="form.note">
+        *본 요청에는 별도의 계정이 필요하지 않습니다. 이미 작성된 정보와 함께 메일 클라이언트가 작동됩니다.
+        </div>
+    </form>
+    </div>
+
+    </div>
+    <!-- /Request Demo Drawer -->
+</body>
+
+</html>
+
